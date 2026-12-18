@@ -26,12 +26,17 @@ I directed Claude Code; it wrote the code. This log shows how I steered it, so y
 
 ## What I verified myself
 - Dry run first, then `--apply`, then a second `--apply` to confirm it creates no duplicates (87 created, then 87 skipped unchanged).
+- 16 unit tests pass, and both audit logs verify as intact (tamper-evident hash chain).
+- Both Claude skills were run from fresh sessions with plain requests that never named the skill; each session found and followed the right one.
 
 ## Honest limits
 - All data is synthetic. Triage rules are illustrative, not real underwriting guidelines.
 - Time-saved numbers use assumed minutes and hourly rate. Real timings would replace them.
 - HubSpot adapter is untested.
-- No real team has used this yet. <!-- EDIT: add a real user and their feedback if you get one -->
+- No real team has used this yet.
 
-## Add your own prompts here
-<!-- EDIT: paste 2-3 of your real prompts and what you changed after Claude's first answer. Only include what actually happened. -->
+## Moments I corrected or pushed back on Claude
+These are my real words from the build, and what changed because of them.
+- **"Is this advanced enough for them? They are offering a lot of money for something you did in 15 seconds."** Then: **"We would have to use actual math and science testing for this, comparing both."** I didn't accept a quick build as proof. This led to the scored comparison of rules vs Claude extraction (field accuracy, confidence intervals, a paired significance test). The report says plainly that the Claude half has not been run and that the rules half is flattered by synthetic data.
+- **"You're confusing two concepts."** Claude had mixed my data cleaning business into this project. I told it to keep them separate, and it split them into their own page and repo.
+- **"If anything needs testing, you need to test it before just making it."** Claude had written the two skill files without testing them. I asked for the test. Fresh sessions then found and used both skills, and the testing also exposed a misplaced skill file and unrealistic dates in the fake data. Both were fixed.
