@@ -1,0 +1,89 @@
+Lead ID,Received,Source,Name,Title,Company,Email,Phone,State,Industry,Employees,Message,Requested Demo
+L-2080,2026-10-15,Web form,"Fairbanks, Taylor",Office Manager,Falcon Retail LLC, taylor@falconretail.example.com ,581-555-0104,FL,Retail,"1,200",,
+L-2081,2026-12-06,Broker email,RILEY CASTELLAN,CEO,Evergreen Dental Group,not-an-email,(644) 555-0153,NY,Healthcare,12,We had a ransomware scare last year and our board wants coverage.,TRUE
+L-2018,12/18/2026,Demo request,ROWAN IVES,,Lone Star Retail,not-an-email,769.555.0107,ca,Retail,approx 50,"Our current policy expires in 2 weeks, deadline is tight.",TRUE
+L-2033,"Nov 18, 2026",Webinar,ROWAN BROOK,Student,"Atlas Software, Inc.", rowan@atlassoftware.example.com ,,OH,Technology,5,Interested in your security scanning tools.,
+L-2029,2026-12-14,Webinar,"Fairbanks, Casey",VP of Operations,Pinecrest Clinic,CFAIRBANKS@PINECRESTCLINIC.EXAMPLE.COM,(543) 555-0148,Texas,Healthcare,250,"Our current policy expires in 2 weeks, deadline is tight.",
+L-2058,11/11/2026,web form,Alex Hartwell,IT Director,NORTHGATE RETAIL,Alex.Hartwell@northgateretail.example.com,276-555-0147,Texas,Retail,250,"Audit coming up, need proof of coverage.",Yes
+L-2059,11/5/2026,Web form,JORDAN KESTREL,Operations Manager,Cobalt Manufacturing, jordan@cobaltmanufactur.example.com ,813-555-0193,TX,Manufacturing,600,Just browsing.,
+L-2052,"Dec 15, 2026",Cold list,AVERY DUNMORE,ciso,Pinecrest Credit Union,averydunmore@outlook.com,,CA,Financial Services,5,We had a ransomware scare last year and our board wants coverage.,No
+L-2012,"Dec 15, 2026",Referral,Morgan Ives,Operations Manager,Cobalt Law Firm LLC,not-an-email,371-555-0145,ca,Professional Services,approx 50,"Our current policy expires in 2 weeks, deadline is tight.",Y
+L-2034,"Nov 16, 2026",Referral,DEVON DUNMORE,Owner,"Cedar Ridge Accounting, Inc.", devon@cedarridgeaccoun.example.com ,262.555.0162,CA,Professional Services,85,"Audit coming up, need proof of coverage.",TRUE
+L-2075,"Oct 1, 2026",Webinar,TAYLOR DUNMORE,Director of Finance,IRONWOOD DENTAL GROUP,Taylor.Dunmore@ironwooddentalgr.example.com,,Florida,Healthcare,40,"Our current policy expires in 2 weeks, deadline is tight.",Y
+L-2066,11/26/2026,Web form,  Quinn Gallo ,Student,COBALT RETAIL,quinngallo@outlook.com,,FL,Retail,,Just browsing.,Yes
+L-2017,2026-11-07,Cold list,CASEY DUNMORE,CEO,Keystone Clinic LLC,not-an-email,,ca,Healthcare,40,"Our current policy expires in 2 weeks, deadline is tight.",No
+L-2015,"Dec 7, 2026",Cold list,  Morgan Hartwell ,ciso,Ironwood Construction, morgan@ironwoodconstruc.example.com ,942-555-0120,FL,Construction,5,"Looking for a quote, our policy renews next month.",false
+L-2006,"Nov 9, 2026",Trade show,"Kestrel, Harper",ciso,Cedar Ridge Dental Group LLC,,223.555.0159,FL,Healthcare,12,Can someone send info?,Yes
+L-2067,"Oct 23, 2026",Web form,Jordan Castellan,Founder,Cobalt Construction,Jordan.Castellan@cobaltconstructi.example.com,(951) 555-0140,TX,Construction,approx 50,Just browsing.,
+L-2037,2026-10-28,Demo request,  Alex Castellan ,Receptionist,"Lone Star Retail, Inc.",alexcastellan@outlook.com,523.555.0115,TX,Retail,600,Client contract requires cyber insurance by end of quarter.,TRUE
+L-2020,2026-11-23,Demo request,  Avery Ives ,President,"Northgate Clinic, Inc.",not-an-email,(652) 555-0140,NY,Healthcare,"1,200",,No
+L-2039,2026-10-14,Webinar,"Kestrel, Casey",Director of Finance,Harbor Manufacturing,caseykestrel@yahoo.com,,ca,Manufacturing,approx 50,Need pricing for cyber coverage ASAP.,
+L-2064,"Nov 28, 2026",Webinar,  Riley Alder ,IT Director,"Evergreen Logistics, Inc.",not-an-email,387-555-0172,TX,Transportation,"1,200","Our current policy expires in 2 weeks, deadline is tight.",No
+L-2036,"Nov 30, 2026",Referral,"Dunmore, Quinn",Founder,Prairie Logistics LLC,Quinn.Dunmore@prairielogistics.example.com,315.555.0190,NY,Transportation,,Can someone send info?,TRUE
+L-2057,"Nov 12, 2026",Webinar,"Dunmore, Avery",CFO,"Ironwood Manufacturing, Inc.",ADUNMORE@IRONWOODMANUFACT.EXAMPLE.COM,457-555-0131,CA,Manufacturing,,,Yes
+L-2084,"Oct 16, 2026",Referral,Riley Castellan,Director of Finance,Keystone Logistics,Riley.Castellan@keystonelogistic.example.com,604-555-0184,ca,Transportation,12,We had a ransomware scare last year and our board wants coverage.,No
+L-2027,"Oct 24, 2026",Trade show,  Rowan Hartwell ,Marketing Coordinator,NORTHGATE RETAIL,,435-555-0143,FL,Retail,"1,200",Client contract requires cyber insurance by end of quarter.,Yes
+L-2072,12/12/2026,Trade show,CASEY JARROW,CEO,Granite Construction, casey@graniteconstruct.example.com ,255.555.0100,OH,Construction,12,"Our current policy expires in 2 weeks, deadline is tight.",Y
+L-2032,10/8/2026,Web form,ALEX CASTELLAN,,Cobalt Logistics LLC,alexcastellan@yahoo.com,(203) 555-0158,ca,Transportation,approx 50,,
+L-3002,2026-11-27,Web form,Pat Vendor,,,pat@leadgenpros.example.com,,,,,We sell leads. Want to partner?,No
+L-2083,2026-10-26,Cold list,Quinn Hartwell,Marketing Coordinator,Beacon Law Firm LLC,QHARTWELL@BEACONLAWFIRM.EXAMPLE.COM,486.555.0172,WA,Professional Services,250,"Audit coming up, need proof of coverage.",No
+L-3003,"Nov 18, 2026",Web form,a,,,a@a.a,,,,,x,No
+L-2070,"Dec 4, 2026",Web form,"Kestrel, Casey",Student,Pinecrest Construction, casey@pinecrestconstru.example.com ,,WA,Construction,250,Just browsing.,Y
+L-2054,2026-12-02,Demo request,Harper Hartwell,Marketing Coordinator,EVERGREEN SOFTWARE,harperhartwell@yahoo.com,821.555.0130,WA,Technology,,Client contract requires cyber insurance by end of quarter.,false
+L-2047,2026-11-24,Cold list,Morgan Alder,Operations Manager,GRANITE SOFTWARE,Morgan.Alder@granitesoftware.example.com,883.555.0154,NY,Technology,,,
+L-2063,11/12/2026,Demo request,Riley Lowell,President,"Meridian Law Firm, Inc.", riley@meridianlawfirm.example.com ,702-555-0196,OH,Professional Services,40,,TRUE
+L-2082,2026-10-17,Web form,CASEY BROOK,ciso,Atlas Accounting,CBROOK@ATLASACCOUNTING.EXAMPLE.COM,418-555-0103,texas,Professional Services,5,We had a ransomware scare last year and our board wants coverage.,No
+L-2014,10/19/2026,Broker email,RILEY FAIRBANKS,,Cedar Ridge Manufacturing,RFAIRBANKS@CEDARRIDGEMANUFA.EXAMPLE.COM,690.555.0183,CA,Manufacturing,12,Just browsing.,
+L-2016,11/4/2026,Demo request,Avery Kestrel,Owner,Harbor Accounting,averykestrel@outlook.com,739-555-0195,texas,Professional Services,85,Need pricing for cyber coverage ASAP.,Yes
+L-2062,"Oct 28, 2026",Broker email,  Alex Gallo ,VP of Operations,IRONWOOD CONSTRUCTION,Alex.Gallo@ironwoodconstruc.example.com,215-555-0106,texas,Construction,12,Interested in your security scanning tools.,false
+L-3000,11/21/2026,Web form,test test,,,test@test.com,,,,,asdf,No
+L-2044,"Oct 19, 2026",Trade show,Quinn Ellery,CFO,"Lone Star Law Firm, Inc.",quinnellery@gmail.com,,NY,Professional Services,12,Need pricing for cyber coverage ASAP.,No
+L-2035,10/20/2026,Webinar,"Lowell, Casey",CFO,"Meridian Software, Inc.",caseylowell@yahoo.com,,CA,Technology,approx 50,Can someone send info?,Y
+L-2013,11/19/2026,Trade show,"Dunmore, Devon",Owner,Prairie Manufacturing,,486.555.0160,NY,Manufacturing,600,Can someone send info?,
+L-2024,"Dec 11, 2026",Demo request,  Rowan Ives ,CFO,Atlas Credit Union LLC, rowan@atlascreditunion.example.com ,(217) 555-0181,OH,Financial Services,12,Interested in your security scanning tools.,No
+L-2038,2026-12-10,Cold list,Jordan Dunmore,Receptionist,"Lone Star Software, Inc.", jordan@lonestarsoftware.example.com ,(973) 555-0135,OH,Technology,12,,
+L-2046,11/15/2026,Web form,Jordan Ellery,Marketing Coordinator,"Meridian Accounting, Inc.",jordanellery@gmail.com,485-555-0140,Texas,Professional Services,approx 50,Need pricing for cyber coverage ASAP.,false
+L-2048,11/23/2026,Referral,Riley Lowell,IT Director,"Granite Credit Union, Inc.",rileylowell@outlook.com,405-555-0139,NY,Financial Services,,Need pricing for cyber coverage ASAP.,Y
+L-2065,11/24/2026,Web form,"Fairbanks, Quinn",President,"Summit Law Firm, Inc.",,813.555.0158,texas,Professional Services,250,Interested in your security scanning tools.,No
+L-2079,"Oct 28, 2026",Referral,  Alex Gallo ,VP of Operations,IRONWOOD CONSTRUCTION,Alex.Gallo@ironwoodconstruc.example.com,215-555-0106,texas,Construction,12,Need pricing for cyber coverage ASAP.,false
+L-2053,10/1/2026,Referral,"Brook, Harper",Operations Manager,Pinecrest Credit Union LLC, harper@pinecrestcreditu.example.com ,(203) 555-0192,TX,Financial Services,85,,TRUE
+L-2041,10/29/2026,Demo request,QUINN KESTREL,CFO,NORTHGATE SOFTWARE,not-an-email,712-555-0163,Texas,Technology,600,Can someone send info?,TRUE
+L-3001,10/15/2026,Web form,Sam Spam,,,buy-seo@seo-deals.example.com,,,,,Boost your SEO rankings today!!!,No
+L-2073,12/1/2026,Broker email,  Rowan Dunmore ,VP of Operations,GRANITE ACCOUNTING,not-an-email,214-555-0131,Texas,Professional Services,12,,
+L-2009,2026-12-12,Cold list,  Riley Castellan ,ciso,"Meridian Accounting, Inc.",,,TX,Professional Services,85,,No
+L-2003,"Oct 6, 2026",Webinar,"Ellery, Skyler",President,Copperhead Law Firm,not-an-email,777-555-0107,Texas,Professional Services,approx 50,Just browsing.,Y
+L-2055,10/27/2026,Web form,  Jordan Ives ,Intern,PRAIRIE CONSTRUCTION,JIVES@PRAIRIECONSTRUCT.EXAMPLE.COM,(636) 555-0113,OH,Construction,12,Need pricing for cyber coverage ASAP.,Yes
+L-2002,10/5/2026,Cold list,Alex Jarrow,Office Manager,Summit Manufacturing,,770.555.0117,texas,Manufacturing,40,"Our current policy expires in 2 weeks, deadline is tight.",Yes
+L-2045,12/13/2026,Demo request,TAYLOR IVES,CEO,Summit Retail LLC,not-an-email,331.555.0180,ca,Retail,"1,200",,Yes
+L-2076,2026-12-12,web form,  Riley Castellan ,ciso,"Meridian Accounting, Inc.",,,TX,Professional Services,85,"Audit coming up, need proof of coverage.",No
+L-2023,11/19/2026,web form,"Jarrow, Rowan",Operations Manager,Keystone Clinic,Rowan.Jarrow@keystoneclinic.example.com,385-555-0134,texas,Healthcare,250,Just browsing.,No
+L-2011,2026-10-18,Referral,Riley Hartwell,Founder,Summit Logistics,rileyhartwell@yahoo.com,967.555.0143,Texas,Transportation,40,"Our current policy expires in 2 weeks, deadline is tight.",Yes
+L-2060,"Oct 16, 2026",Trade show,Riley Castellan,Director of Finance,Keystone Logistics,Riley.Castellan@keystonelogistic.example.com,604-555-0184,ca,Transportation,12,"Audit coming up, need proof of coverage.",No
+L-2071,11/19/2026,Web form,"Castellan, Skyler",Operations Manager,Cobalt Credit Union LLC,skylercastellan@gmail.com,854.555.0174,TX,Financial Services,5,Need pricing for cyber coverage ASAP.,No
+L-2007,10/16/2026,Demo request,  Morgan Ellery ,ciso,Harbor Manufacturing LLC,morganellery@yahoo.com,340.555.0155,texas,Manufacturing,600,"Audit coming up, need proof of coverage.",TRUE
+L-2008,11/19/2026,Trade show,MORGAN CASTELLAN,Operations Manager,Cedar Ridge Law Firm LLC,MCASTELLAN@CEDARRIDGELAWFIR.EXAMPLE.COM,,ca,Professional Services,600,Interested in your security scanning tools.,false
+L-2074,"Dec 11, 2026",Broker email,  Taylor Kestrel ,,FALCON CONSTRUCTION,Taylor.Kestrel@falconconstructi.example.com,(369) 555-0100,TX,Construction,approx 50,,TRUE
+L-2005,"Dec 13, 2026",web form,"Castellan, Quinn",Intern,Pinecrest Law Firm LLC,quinncastellan@yahoo.com,,CA,Professional Services,12,We had a ransomware scare last year and our board wants coverage.,TRUE
+L-2019,12/13/2026,Trade show,Jordan Ives,CFO,"Bluebonnet Manufacturing, Inc.", jordan@bluebonnetmanufa.example.com ,533-555-0178,OH,Manufacturing,,"Our current policy expires in 2 weeks, deadline is tight.",false
+L-2022,10/26/2026,Broker email,"Lowell, Taylor",CFO,Granite Clinic LLC, taylor@graniteclinic.example.com ,,Texas,Healthcare,5,Just browsing.,Y
+L-2010,12/5/2026,Demo request,Avery Castellan,Receptionist,Summit Credit Union,Avery.Castellan@summitcreditunio.example.com,,FL,Financial Services,250,Client contract requires cyber insurance by end of quarter.,false
+L-2051,10/26/2026,Webinar,  Jordan Alder ,Receptionist,Cedar Ridge Software LLC, jordan@cedarridgesoftwa.example.com ,(642) 555-0111,Texas,Technology,85,Client contract requires cyber insurance by end of quarter.,false
+L-2028,12/11/2026,Cold list,"Alder, Taylor",Office Manager,Cedar Ridge Software LLC,TALDER@CEDARRIDGESOFTWA.EXAMPLE.COM,246-555-0158,FL,Technology,250,Can someone send info?,Yes
+L-2040,2026-11-12,Web form,JORDAN ALDER,VP of Operations,"Granite Retail, Inc.",JALDER@GRANITERETAIL.EXAMPLE.COM,624.555.0143,OH,Retail,250,"Audit coming up, need proof of coverage.",Y
+L-2030,12/7/2026,Cold list,Morgan Dunmore,ciso,Meridian Dental Group, morgan@meridiandentalgr.example.com ,506-555-0138,CA,Healthcare,approx 50,"Looking for a quote, our policy renews next month.",
+L-2056,2026-10-26,Webinar,Quinn Hartwell,Marketing Coordinator,Beacon Law Firm LLC,QHARTWELL@BEACONLAWFIRM.EXAMPLE.COM,486.555.0172,WA,Professional Services,250,We had a ransomware scare last year and our board wants coverage.,No
+L-2004,"Nov 25, 2026",Webinar,Avery Jarrow,Marketing Coordinator,"Beacon Credit Union, Inc.",AJARROW@BEACONCREDITUNIO.EXAMPLE.COM,,OH,Financial Services,12,,false
+L-2001,2026-12-06,Web form,RILEY CASTELLAN,CEO,Evergreen Dental Group,not-an-email,(644) 555-0153,NY,Healthcare,12,"Our current policy expires in 2 weeks, deadline is tight.",TRUE
+L-2068,12/4/2026,Demo request,  Taylor Alder ,Marketing Coordinator,CEDAR RIDGE ACCOUNTING,,902-555-0192,CA,Professional Services,600,Interested in your security scanning tools.,Y
+L-2078,10/16/2026,Webinar,  Morgan Ellery ,ciso,Harbor Manufacturing LLC,morganellery@yahoo.com,340.555.0155,texas,Manufacturing,600,,TRUE
+L-2061,2026-11-09,Web form,"Lowell, Quinn",Receptionist,"Falcon Construction, Inc.",,626.555.0102,NY,Construction,"1,200",Just browsing.,No
+L-2069,2026-10-15,Webinar,"Fairbanks, Taylor",Office Manager,Falcon Retail LLC, taylor@falconretail.example.com ,581-555-0104,FL,Retail,"1,200","Looking for a quote, our policy renews next month.",
+L-2049,2026-10-17,Web form,CASEY BROOK,ciso,Atlas Accounting,CBROOK@ATLASACCOUNTING.EXAMPLE.COM,418-555-0103,texas,Professional Services,5,,No
+L-2031,2026-11-29,Demo request,Harper Jarrow,Director of Finance,EVERGREEN CREDIT UNION,harperjarrow@outlook.com,(736) 555-0196,Florida,Financial Services,85,,Yes
+L-2077,2026-10-14,Trade show,"Kestrel, Casey",Director of Finance,Harbor Manufacturing,caseykestrel@yahoo.com,,ca,Manufacturing,approx 50,"Looking for a quote, our policy renews next month.",
+L-2043,2026-12-11,Referral,"Ives, Harper",Founder,PRAIRIE CONSTRUCTION, harper@prairieconstruct.example.com ,294-555-0134,texas,Construction,"1,200","Audit coming up, need proof of coverage.",TRUE
+L-2050,11/6/2026,Demo request,  Quinn Hartwell ,CEO,Pinecrest Logistics LLC,QHARTWELL@PINECRESTLOGISTI.EXAMPLE.COM,,WA,Transportation,600,Can someone send info?,No
+L-2025,2026-10-09,Referral,JORDAN ELLERY,CEO,SUMMIT RETAIL, jordan@summitretail.example.com ,312.555.0120,TX,Retail,40,Need pricing for cyber coverage ASAP.,Y
+L-2042,"Nov 5, 2026",web form,"Ives, Taylor",Office Manager,Prairie Manufacturing LLC,TIVES@PRAIRIEMANUFACTU.EXAMPLE.COM,464-555-0172,TX,Manufacturing,"1,200",Just browsing.,TRUE
+L-2021,11/2/2026,Referral,DEVON ELLERY,Student,SUMMIT LAW FIRM,,,Texas,Professional Services,40,"Audit coming up, need proof of coverage.",No
+L-2026,"Oct 15, 2026",Demo request,"Ellery, Devon",Receptionist,Meridian Manufacturing,devonellery@yahoo.com,(456) 555-0104,TX,Manufacturing,approx 50,"Our current policy expires in 2 weeks, deadline is tight.",No

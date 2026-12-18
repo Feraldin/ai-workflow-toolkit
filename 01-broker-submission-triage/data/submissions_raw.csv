@@ -1,0 +1,103 @@
+Submission ID,Received,Broker,Insured Name,Contact Email,Phone,State,Industry,Annual Revenue,Employees,Records Count,MFA,EDR,Backups,Prior Incidents (3yr),Limit Requested,Effective Date,Notes
+SUB-1096,11/20/2026,Acme Risk Partners,riverbend realty L.L.C.,it@riverbendrealty.example.com,,TX,real estate,,35,unknown,Yes,no,Y,none,500k,2026-12-22,"ransomware 2024, remediated"
+SUB-1075,"Oct 11, 2026",Acme Risk Partners,Redline Realty,not an email,,Texas,Real Estate,99321k,709,500,true,no,TRUE,2,"2,000,000",12-22-2026,"ransomware 2024, remediated"
+SUB-1097,10-31-2026,Delta Insurance Group,  Willow Creek Credit Union  , it@willowcreekcreditu.example.com ,15455550197,California,financial services,$3.3M,approx 50,unknown,no,1,,0,"2,000,000",2026-11-20,
+SUB-1019,11-16-2026,acme risk partners,Summit Construction Inc,IT@SUMMITCONSTRUCTION.EXAMPLE.COM,,WA,construction,8811k,approx 50,5000,N,None,None,none,"$1,000,000","Feb 27, 2027","ransomware 2024, remediated"
+SUB-1013,12-04-2026,acme risk partners,sagebrush clinic LLP,it@sagebrushclinic.example.com,13115550176,Ohio,HEALTHCARE,$40.4M,288,unknown,TRUE,unknown,1,0,$10M,01-19-2027,prior carrier non-renewed
+SUB-1025,12/9/2026,acme risk partners,cedar ridge staffing Inc.,not an email,966.555.0172,California,Professional Services,21.5 mm,approx 50,unknown,true,?,Yes,0,"2,000,000",12-29-2026,prior carrier non-renewed
+SUB-1007,12/12/2026,Acme Risk Partners,  Pinecrest Realty   LLP,,547-555-0113,NY,Real Estate,170562k,"1,218",120000,Yes,false,true,0,1M,2027-02-25,NEW - rush
+SUB-1053,"Oct 2, 2026",Acme Risk Partners,EVERGREEN ONLINE CASINO Inc.,it@evergreenonlinecas.example.com,441.555.0199,Washington,gambling,629k,4,,false,yes,Yes,0,$2M,"Feb 21, 2027",prior carrier non-renewed
+SUB-1049,"Oct 9, 2026",Acme Risk Partners,lone star logistics Corp,IT@LONESTARLOGISTICS.EXAMPLE.COM,(508) 555-0115,TX,transportation,,approx 50,500,true,unknown,Yes,none,$10M,"Dec 24, 2026",
+SUB-1078,10/31/2026,Delta Ins. Grp,sagebrush staffing LLP,IT@SAGEBRUSHSTAFFING.EXAMPLE.COM,(930) 555-0109,New York,Professional Services,5.0 mm,approx 50,,yes,No,TRUE,3,500k,12/11/2026,
+SUB-1087,11/4/2026,Delta Insurance Group,Willow Creek Online Casino Corp,IT@WILLOWCREEKONLINEC.EXAMPLE.COM,,ca,gambling,,approx 50,unknown,Y,true,yes,,5M,02-01-2027,prior carrier non-renewed
+SUB-1058,12/6/2026,Brightline Brokers,  Prairie Construction   Corp,not an email,628-555-0131,Texas,CONSTRUCTION,"$118,825,186.00",848,,yes,TRUE,N,none,$10M,1/2/2027,renewal
+SUB-1098,"Oct 9, 2026",acme risk partners,lone star logistics Corp,IT@LONESTARLOGISTICS.EXAMPLE.COM,(508) 555-0115,TX,transportation,,approx 50,500,true,unknown,Yes,none,$10M,"Dec 24, 2026",
+SUB-1046,2026-10-17,acme risk partners,SAGEBRUSH SOFTWARE L.L.C.,IT@SAGEBRUSHSOFTWARE.EXAMPLE.COM,(279) 555-0137,ca,TECHNOLOGY,"$40,595,230.00",289,unknown,Y,false,TRUE,0,500k,2027-02-02,NEW - rush
+SUB-1079,"Oct 27, 2026",Acme Risk Partners,SAGEBRUSH STAFFING Co.,not an email,17335550121,TX,Professional Services,$53.1M,,120000,?,Enabled,N/A,0,,"Dec 31, 2026",
+SUB-1094,10/3/2026,Delta Ins. Grp,ATLAS RETAIL Corp, it@atlasretail.example.com ,416-555-0198,New York,retail,$0.7M,4,unknown,true,Enabled,TRUE,,"$1,000,000",2/6/2027,NEW - rush
+SUB-1088,2026-11-13,acme risk partners,ATLAS ACCOUNTING Inc.,IT@ATLASACCOUNTING.EXAMPLE.COM,928-555-0141,tx,professional services,93.8 mm,,,Enabled,yes,FALSE,2,$10M,11/28/2026,"ransomware 2024, remediated"
+SUB-1012,"Nov 26, 2026",Acme Risk Partners,PINECREST RETAIL Inc.,,540-555-0152,Washington,Retail,"$10,968,870.00",approx 50,,FALSE,None,Y,1,$10M,2/20/2027,renewal
+SUB-1069,"Oct 31, 2026",Delta Insurance Group,  Willow Creek Crypto Exchange   LLP,it@willowcreekcryptoe.example.com,,WA,CRYPTOCURRENCY,$41.5M,296,,Y,no,TRUE,3,500k,2027-01-12,NEW - rush
+SUB-1048,"Nov 20, 2026",Brightline Brokers,Northgate Construction Inc.,ops@northgateconstruct.example.com,,Ohio,Construction,56.6 mm,,5000,1,N,?,,$2M,"Apr 4, 2027",prior carrier non-renewed
+SUB-1027,11-22-2026,Delta Ins. Grp,IRONWOOD STAFFING, it@ironwoodstaffing.example.com ,16485550189,FL,Professional Services,,"1,155",,Yes,No,Enabled,0,,02-19-2027,NEW - rush
+SUB-1043,2026-11-16,acme risk partners,SAGEBRUSH CRYPTO EXCHANGE Inc.,,12775550122,Washington,CRYPTOCURRENCY,6855k,,25000,1,Yes,TRUE,2,"$1,000,000",12-15-2026,renewal
+SUB-1095,"Nov 20, 2026",Acme Risk Partners,Northgate Construction Inc,ops@northgateconstruct.example.com,,Ohio,Construction,56.6 mm,,5000,Yes,N,?,,$2M,"Apr 4, 2027",prior carrier non-renewed
+SUB-1001,12/5/2026,Delta Ins. Grp,  Willow Creek Logistics   Corp,it@willowcreeklogisti.example.com,230-555-0111,TX,TRANSPORTATION,7505k,53,,Enabled,N,Y,0,$10M,1/15/2027,NEW - rush
+SUB-1032,2026-11-12,Delta Ins. Grp,atlas online casino LLC,IT@ATLASONLINECASINO.EXAMPLE.COM,,Washington,GAMBLING,"$167,958,467.00",1199,,yes,yes,Y,0,$10M,04-11-2027,
+SUB-1036,2026-12-15,Acme Risk Partners,summit law firm Corp,IT@SUMMITLAWFIRM.EXAMPLE.COM,(802) 555-0141,OH,professional services,"$3,446,801",approx 50,800000,Enabled,TRUE,No,,5M,4/26/2027,
+SUB-1029,"Nov 29, 2026",Acme Risk Partners,FALCON CRYPTO EXCHANGE LLP,not an email,(804) 555-0142,New York,Cryptocurrency,96979k,692,,No,no,Yes,0,500k,"Mar 5, 2027",prior carrier non-renewed
+SUB-1067,10-02-2026,Delta Insurance Group,  Prairie Manufacturing  ,not an email,880-555-0127,ca,MANUFACTURING,"$4,378,442",approx 50,unknown,No,unknown,yes,3,,2026-11-15,"ransomware 2024, remediated"
+SUB-1024,12/11/2026,acme risk partners,REDLINE SOFTWARE LLP, it@redlinesoftware.example.com ,876-555-0110,OH,Technology,18741k,133,,yes,N/A,TRUE,0,"2,000,000",2027-03-03,NEW - rush
+SUB-1022,2026-11-16,Acme Risk Partners,MERIDIAN STAFFING Co., it@meridianstaffing.example.com ,,fl,Professional Services,"120,756,979",approx 50,unknown,false,Y,yes,0,$2M,2/9/2027,
+SUB-1071,2026-12-11,Delta Insurance Group,  Summit Clinic   L.L.C.,it@summitclinic.example.com,15525550182,oh,healthcare,"$66,022,542.00",approx 50,,FALSE,Enabled,No,3,500k,2027-04-11,NEW - rush
+SUB-1084,2026-11-21,Brightline Brokers,Orchard Manufacturing LLP,not an email,304-555-0168,New York,manufacturing,"52,700,251",376,unknown,1,TRUE,Enabled,2,$2M,2/20/2027,"ransomware 2024, remediated"
+SUB-1030,"Dec 7, 2026",Acme Risk Partners,Bluebonnet Retail L.L.C.,ops@bluebonnetretail.example.com,370.555.0188,TX,Retail,$23.4M,,,TRUE,N,TRUE,none,"2,000,000",2027-04-28,
+SUB-1072,11/1/2026,Delta Ins. Grp,PRAIRIE SOFTWARE Co.,it@prairiesoftware.example.com,,ca,Technology,"$2,506,671",17,120000,Yes,1,FALSE,0,"2,000,000",2027-02-25,prior carrier non-renewed
+SUB-1060,12-01-2026,Delta Insurance Group,  Ironwood Retail   LLP,IT@IRONWOODRETAIL.EXAMPLE.COM,820-555-0165,Ohio,RETAIL,$0.6M,approx 50,unknown,true,1,Yes,0,$10M,"Jan 13, 2027",prior carrier non-renewed
+SUB-1066,12-18-2026,Delta Insurance Group,CEDAR RIDGE LAW FIRM,ops@cedarridgelawfirm.example.com,971.555.0134,California,PROFESSIONAL SERVICES,,288,unknown,1,TRUE,0,0,1M,03-18-2027,prior carrier non-renewed
+SUB-1039,11/20/2026,Brightline Brokers,riverbend realty L.L.C.,it@riverbendrealty.example.com,,TX,real estate,,35,unknown,Y,no,Y,none,500k,2026-12-22,"ransomware 2024, remediated"
+SUB-1004,2026-11-29,Delta Insurance Group,Summit Staffing Inc,ops@summitstaffing.example.com,15905550176,ny,professional services,973k,6,,yes,1,true,0,1M,2027-02-28,
+SUB-1016,10-12-2026,Delta Insurance Group,  Granite Manufacturing  ,not an email,16565550120,Texas,manufacturing,"5,313,824",approx 50,,Y,true,TRUE,,$2M,12/20/2026,NEW - rush
+SUB-1074,"Oct 17, 2026",Delta Insurance Group,KEYSTONE RETAIL,,560-555-0121,ca,RETAIL,27.3 mm,195,800000,Enabled,FALSE,Yes,,$2M,2026-11-03,prior carrier non-renewed
+SUB-1056,11-20-2026,Delta Ins. Grp,evergreen law firm Inc.,it@evergreenlawfirm.example.com,,Florida,Professional Services,"$4,021,184.00",28,unknown,N,false,No,0,1M,12-16-2026,"ransomware 2024, remediated"
+SUB-1005,12-04-2026,Brightline Brokers,SAGEBRUSH ONLINE CASINO LLC,it@sagebrushonlinecas.example.com,(446) 555-0172,CA,GAMBLING,31.8 mm,227,unknown,yes,N,1,0,5M,03-31-2027,NEW - rush
+SUB-1045,10-30-2026,Brightline Brokers,WILLOW CREEK REALTY Co., it@willowcreekrealty.example.com ,283-555-0174,Texas,real estate,"$2,069,555.00",14,unknown,TRUE,Y,0,one,1M,03-02-2027,
+SUB-1044,"Dec 13, 2026",Delta Ins. Grp,MESA CLINIC LLP, it@mesaclinic.example.com ,,TX,Healthcare,146.7 mm,,unknown,1,true,yes,1,500k,3/24/2027,"ransomware 2024, remediated"
+SUB-1042,10-26-2026,Acme Risk Partners,  Mesa Accounting   LLP,it@mesaaccounting.example.com,,Florida,PROFESSIONAL SERVICES,$84.4M,approx 50,500,Yes,yes,Yes,3,1M,2027-03-25,renewal
+SUB-1063,11-30-2026,Acme Risk Partners,atlas staffing LLP,,12805550144,ny,professional services,"$40,728,490.00",290,unknown,yes,false,true,0,"2,000,000",12/28/2026,NEW - rush
+SUB-1038,"Nov 8, 2026",Brightline Brokers,pinecrest realty LLP, it@pinecrestrealty.example.com ,13565550187,NY,Real Estate,"$85,332,562",approx 50,unknown,false,N/A,Enabled,one,500k,12-06-2026,prior carrier non-renewed
+SUB-1026,"Nov 25, 2026",Delta Insurance Group,Bluebonnet Online Casino,ops@bluebonnetonlineca.example.com,556.555.0152,California,GAMBLING,"$174,950,114",,unknown,TRUE,TRUE,Yes,1,"$1,000,000","Apr 7, 2027",
+SUB-1021,11-15-2026,Brightline Brokers,lone star construction Inc.,not an email,210-555-0166,FL,Construction,"$115,818,067.00",approx 50,800000,TRUE,yes,yes,one,$10M,03-31-2027,NEW - rush
+SUB-1081,"Nov 22, 2026",Brightline Brokers,Granite Law Firm LLC,ops@granitelawfirm.example.com,889-555-0163,wa,professional services,"177,209,892","1,265",,?,Enabled,Enabled,0,1M,2027-01-03,"ransomware 2024, remediated"
+SUB-1059,"Dec 5, 2026",acme risk partners,cobalt retail,,15745550197,Washington,Retail,18.4 mm,131,unknown,TRUE,true,Yes,1,$10M,03-16-2027,
+SUB-1092,"Nov 26, 2026",acme risk partners,PINECREST RETAIL Inc.,,540-555-0152,Washington,Retail,"$10,968,870.00",approx 50,,Yes,None,Y,1,$10M,2/20/2027,renewal
+SUB-1014,2026-10-09,acme risk partners,  Riverbend Clinic   Co.,,588-555-0186,ny,HEALTHCARE,$83.9M,599,,false,TRUE,Enabled,,$2M,11-14-2026,prior carrier non-renewed
+SUB-1033,10/20/2026,acme risk partners,NORTHGATE ACCOUNTING Corp,,19415550186,ny,professional services,"$37,841,264",270,unknown,1,Enabled,1,0,,11-10-2026,prior carrier non-renewed
+SUB-1057,10-10-2026,Brightline Brokers,  Ironwood Online Casino   LLP,IT@IRONWOODONLINECASI.EXAMPLE.COM,901.555.0151,Ohio,Gambling,"$799,058.00",5,,true,no,FALSE,0,$10M,3/5/2027,renewal
+SUB-1020,10/17/2026,Delta Insurance Group,sagebrush logistics Co.,,670-555-0190,Ohio,Transportation,"$967,796.00",,unknown,Enabled,Enabled,no,2,"2,000,000","Feb 27, 2027",renewal
+SUB-1086,10/7/2026,acme risk partners,atlas construction,it@atlasconstruction.example.com,,New York,Construction,,approx 50,unknown,Enabled,false,1,2,"2,000,000",2/7/2027,"ransomware 2024, remediated"
+SUB-1018,10-31-2026,acme risk partners,  Willow Creek Credit Union  , it@willowcreekcreditu.example.com ,15455550197,California,financial services,$3.3M,approx 50,unknown,no,1,,0,"2,000,000",2026-11-20,
+SUB-1080,10-31-2026,Delta Insurance Group,summit software LLP,ops@summitsoftware.example.com,866-555-0176,Texas,technology,38559k,approx 50,25000,no,false,yes,1,$10M,2026-12-14,prior carrier non-renewed
+SUB-1040,2026-11-05,Brightline Brokers,willow creek dental group L.L.C.,,,tx,Healthcare,"$71,392,462",509,800000,1,FALSE,Yes,0,500k,12-18-2026,"ransomware 2024, remediated"
+SUB-1062,10-21-2026,Delta Ins. Grp,falcon clinic LLP,,938.555.0187,ny,healthcare,"40,768,361",,,no,0,yes,3,5M,1/17/2027,prior carrier non-renewed
+SUB-1035,12-06-2026,Delta Ins. Grp,sagebrush manufacturing,it@sagebrushmanufactu.example.com,607-555-0135,NY,manufacturing,"$10,919,431",77,,true,false,Enabled,0,$10M,1/27/2027,renewal
+SUB-1089,2026-10-29,Delta Insurance Group,REDLINE CLINIC Co.,ops@redlineclinic.example.com,474.555.0141,Washington,HEALTHCARE,2355k,approx 50,unknown,1,Yes,TRUE,0,500k,2027-01-03,"ransomware 2024, remediated"
+SUB-1011,12-02-2026,acme risk partners,  Willow Creek Credit Union   LLC,not an email,,FL,Financial Services,"$720,107",5,unknown,Yes,None,yes,0,"2,000,000",01-12-2027,prior carrier non-renewed
+SUB-1052,"Dec 8, 2026",Delta Ins. Grp,COBALT REALTY Corp,not an email,(500) 555-0141,OH,real estate,"$2,272,497.00",,unknown,TRUE,Enabled,TRUE,0,"$1,000,000","Jan 11, 2027",renewal
+SUB-1055,2026-10-09,Delta Ins. Grp,Cobalt Dental Group Co.,it@cobaltdentalgroup.example.com,15165550150,fl,healthcare,,1182,,1,Enabled,Y,0,500k,3/1/2027,
+SUB-1085,2026-11-01,Delta Ins. Grp,  Summit Realty   L.L.C.,ops@summitrealty.example.com,,Texas,real estate,"13,863,048",99,800000,yes,None,Y,0,500k,"Mar 25, 2027",NEW - rush
+SUB-1083,"Oct 23, 2026",Brightline Brokers,Redline Online Casino, it@redlineonlinecasin.example.com ,(245) 555-0190,CA,gambling,"$31,542,320.00",225,unknown,true,Enabled,1,one,500k,2/16/2027,"ransomware 2024, remediated"
+SUB-1037,10/23/2026,Acme Risk Partners,cobalt accounting LLP,not an email,351-555-0108,New York,PROFESSIONAL SERVICES,,,unknown,true,No,Enabled,3,"2,000,000","Feb 25, 2027",
+SUB-1065,"Oct 10, 2026",acme risk partners,  Lone Star Software   Inc, it@lonestarsoftware.example.com ,397.555.0114,OH,TECHNOLOGY,27.9 mm,199,unknown,1,Enabled,TRUE,3,$10M,"Nov 16, 2026","ransomware 2024, remediated"
+SUB-1051,11/23/2026,acme risk partners,Harbor Online Casino Inc, it@harboronlinecasino.example.com ,15175550165,ca,gambling,$101.1M,722,,1,yes,TRUE,1,$10M,"Jan 24, 2027","ransomware 2024, remediated"
+SUB-1008,"Dec 18, 2026",Brightline Brokers,  Cobalt Construction   LLP, it@cobaltconstruction.example.com ,,ca,CONSTRUCTION,0.6 mm,4,25000,true,N/A,?,3,$2M,1/16/2027,
+SUB-1006,2026-12-16,Delta Ins. Grp,EVERGREEN CONSTRUCTION L.L.C.,it@evergreenconstruct.example.com,(272) 555-0190,TX,Construction,"$6,645,739",47,800000,true,false,TRUE,1,"2,000,000",1/24/2027,"ransomware 2024, remediated"
+SUB-1028,2026-10-03,Acme Risk Partners,cobalt construction,ops@cobaltconstruction.example.com,548.555.0164,CA,construction,"$4,185,682.00",approx 50,,true,yes,N,none,500k,"Dec 16, 2026",
+SUB-1034,2026-12-04,Acme Risk Partners,Prairie Clinic, it@prairieclinic.example.com ,(704) 555-0114,TX,HEALTHCARE,"19,611,786",approx 50,unknown,true,N,Enabled,2,500k,2/28/2027,"ransomware 2024, remediated"
+SUB-1091,10/10/2026,Delta Ins. Grp,Atlas Clinic   Co,it@atlasclinic.example.com,850.555.0149,Texas,HEALTHCARE,"$2,544,084",18,25000,Enabled,N,N/A,one,$2M,"Feb 20, 2027","ransomware 2024, remediated"
+SUB-1009,2026-10-07,Delta Ins. Grp,Mesa Retail L.L.C.,not an email,,tx,RETAIL,$57.9M,413,25000,1,Enabled,true,none,1M,2026-11-09,prior carrier non-renewed
+SUB-1076,"Oct 31, 2026",Acme Risk Partners,Mesa Clinic LLC,,13755550110,Washington,HEALTHCARE,,13,800000,0,Yes,yes,3,"$1,000,000",12-30-2026,
+SUB-1003,2026-10-08,Brightline Brokers,Meridian Manufacturing,IT@MERIDIANMANUFACTUR.EXAMPLE.COM,12325550140,California,Manufacturing,,,unknown,0,Y,1,none,500k,02-02-2027,
+SUB-1093,2026-10-09,acme risk partners,Riverbend Clinic   Co,,588-555-0186,ny,HEALTHCARE,$83.9M,599,,false,TRUE,Enabled,,$2M,11-14-2026,prior carrier non-renewed
+SUB-1061,2026-10-05,Acme Risk Partners,  Riverbend Online Casino   LLC,IT@RIVERBENDONLINECAS.EXAMPLE.COM,,Washington,Gambling,"$120,304,556.00",859,unknown,yes,Y,TRUE,,"$1,000,000",2026-11-24,prior carrier non-renewed
+SUB-1023,12-17-2026,Delta Insurance Group,  Granite Software   Inc.,ops@granitesoftware.example.com,(548) 555-0123,Washington,technology,"$106,617,362",approx 50,120000,Y,yes,true,1,"2,000,000","May 14, 2027",NEW - rush
+SUB-1070,10/26/2026,acme risk partners,SAGEBRUSH LAW FIRM L.L.C.,it@sagebrushlawfirm.example.com,(303) 555-0176,Florida,PROFESSIONAL SERVICES,"$1,438,660.00",10,,Enabled,true,1,none,$10M,2027-01-31,renewal
+SUB-1090,2026-11-01,Acme Risk Partners,  Riverbend Law Firm   Inc,,512-555-0192,Florida,PROFESSIONAL SERVICES,"$27,207,474",194,,unknown,Yes,None,1,$2M,3/18/2027,
+SUB-1054,"Nov 12, 2026",acme risk partners,Cedar Ridge Software,IT@CEDARRIDGESOFTWARE.EXAMPLE.COM,275-555-0157,fl,technology,"$11,680,371",,unknown,None,0,true,0,1M,2027-01-17,
+SUB-1073,11-03-2026,Brightline Brokers,falcon online casino LLP,not an email,(709) 555-0159,fl,gambling,$142.8M,,,unknown,true,TRUE,0,$2M,01-07-2027,
+SUB-1099,"Oct 23, 2026",acme risk partners,Redline Online Casino, it@redlineonlinecasin.example.com ,(245) 555-0190,CA,gambling,"$31,542,320.00",225,unknown,true,Enabled,1,one,500k,2/16/2027,"ransomware 2024, remediated"
+SUB-1017,"Oct 26, 2026",Delta Ins. Grp,Pinecrest Realty,not an email,(589) 555-0161,Ohio,real estate,55.3 mm,395,120000,TRUE,FALSE,N,none,"$1,000,000",2/18/2027,
+SUB-1041,10/3/2026,Acme Risk Partners,ATLAS RETAIL Corp, it@atlasretail.example.com ,416-555-0198,New York,retail,$0.7M,4,unknown,true,Enabled,TRUE,,"$1,000,000",2/6/2027,NEW - rush
+SUB-1047,"Nov 9, 2026",acme risk partners,orchard software,,17845550156,Washington,technology,9184k,approx 50,5000,yes,?,Yes,,1M,2/4/2027,
+SUB-1002,10/11/2026,Delta Insurance Group,Cedar Ridge Realty Corp,not an email,,Florida,REAL ESTATE,"910,271",6,,None,1,yes,0,5M,2026-11-13,prior carrier non-renewed
+SUB-1068,"Oct 14, 2026",Delta Insurance Group,Beacon Construction,not an email,673.555.0186,tx,Construction,0.8 mm,5,unknown,?,Yes,TRUE,0,5M,2027-02-10,
+SUB-1010,"Nov 28, 2026",Delta Ins. Grp,northgate law firm Inc,not an email,(869) 555-0167,fl,PROFESSIONAL SERVICES,$8.3M,59,25000,Y,0,Enabled,0,,2/15/2027,
+SUB-1077,2026-10-07,Delta Ins. Grp,  Ironwood Retail   LLP,,17535550142,ca,Retail,"$1,759,132.00",,500,no,false,Yes,one,5M,"Feb 14, 2027",
+SUB-1082,"Nov 6, 2026",Acme Risk Partners,Atlas Realty LLC,it@atlasrealty.example.com,,ca,REAL ESTATE,,685,,false,Yes,Yes,0,$2M,02-18-2027,renewal
+SUB-1100,11/4/2026,Acme Risk Partners,Willow Creek Online Casino Corp,IT@WILLOWCREEKONLINEC.EXAMPLE.COM,,ca,gambling,,approx 50,unknown,Yes,true,yes,,5M,02-01-2027,prior carrier non-renewed
+SUB-1101,11-16-2026,Delta Ins. Grp,Summit Construction Inc,IT@SUMMITCONSTRUCTION.EXAMPLE.COM,,WA,construction,8811k,approx 50,5000,N,None,None,none,"$1,000,000","Feb 27, 2027","ransomware 2024, remediated"
+SUB-1015,11-18-2026,acme risk partners,ATLAS CLINIC Co.,IT@ATLASCLINIC.EXAMPLE.COM,225-555-0105,Ohio,HEALTHCARE,"$2,382,108",approx 50,800000,TRUE,No,No,1,"2,000,000","Jan 17, 2027",
+SUB-1050,10/10/2026,Delta Insurance Group,  Atlas Clinic   Co.,it@atlasclinic.example.com,850.555.0149,Texas,HEALTHCARE,"$2,544,084",18,25000,Enabled,N,N/A,one,$2M,"Feb 20, 2027","ransomware 2024, remediated"
+SUB-1064,2026-10-09,Delta Insurance Group,  Falcon Crypto Exchange   Inc,ops@falconcryptoexchan.example.com,866.555.0125,New York,cryptocurrency,"$3,163,989.00",22,800000,Yes,Enabled,None,1,,12-10-2026,
+SUB-1031,10-20-2026,Delta Ins. Grp,REDLINE CLINIC,it@redlineclinic.example.com,,Florida,HEALTHCARE,19.8 mm,approx 50,25000,No,true,Yes,one,500k,1/13/2027,prior carrier non-renewed
+SUB-1102,2026-10-07,Brightline Brokers,Mesa Retail L.L.C,not an email,,tx,RETAIL,$57.9M,413,25000,1,Enabled,true,none,1M,2026-11-09,prior carrier non-renewed

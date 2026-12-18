@@ -1,0 +1,2552 @@
+[
+ {
+  "id": "E-001",
+  "text": "Hi team,\n\nThey are based in Ohio. Mfa is on everywhere. Submission for Summit Credit Union. They have about 12 employees. History: three incidents since 2023. Revenue came in at $18,000,000 last year. Requested coverage: $5,000,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Credit Union",
+   "industry": "Financial Services",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": null,
+   "backups": null,
+   "incidents": 3,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-002",
+  "text": "Hi team,\n\nAddress: 410 Main St, Dayton, OH 76956. Submission for Cedar Ridge Clinic. Revenue came in at $4,000,000 last year. We are evaluating edr vendors. History: no prior claims or incidents. A team of forty people. We do not currently back up servers. They are looking for a two million dollars limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Clinic",
+   "industry": "Healthcare",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 40,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-003",
+  "text": "Hi team,\n\nWe keep tested backups offsite. Address: 410 Main St, Austin, TX 72999. A team of 12 people. Policy ref 44812, prior carrier expires in March. Submission for Northgate Law Firm. Revenue came in at 32.0 million last year. History: 2 incidents since 2023. Requested coverage: one million dollars.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Law Firm",
+   "industry": "Professional Services",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 12,
+   "mfa": null,
+   "edr": null,
+   "backups": true,
+   "incidents": 2,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-004",
+  "text": "Hi team,\n\nThey are looking for a 10.0 million limit. Address: 410 Main St, Tampa, FL 71550. Headcount: 40 staff. Annual revenue is 2.0 million. History: 2 incidents since 2023. Submission for Meridian Retail.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Retail",
+   "industry": "Retail",
+   "state": "FL",
+   "revenue": 2000000,
+   "employees": 40,
+   "mfa": null,
+   "edr": null,
+   "backups": null,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-005",
+  "text": "Hi team,\n\nWe run endpoint detection and response on all laptops. Mfa is enforced on all accounts. Submission for Prairie Construction. Annual revenue is $9.0M. They are based in California. They are looking for a 10.0 million limit. History: 3 security incidents in the past 3 years. A team of 8 people. Policy ref 44812, prior carrier expires in March.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Construction",
+   "industry": "Construction",
+   "state": "CA",
+   "revenue": 9000000,
+   "employees": 8,
+   "mfa": true,
+   "edr": true,
+   "backups": null,
+   "incidents": 3,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-006",
+  "text": "Hi team,\n\nRevenue came in at $4,000,000 last year. Submission for Ironwood Law Firm. History: 2 incidents since 2023. They are looking for a $500k limit. We keep tested backups offsite. A team of 120 people. Address: 410 Main St, Dayton, OH 72738. We are evaluating edr vendors.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Law Firm",
+   "industry": "Professional Services",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 120,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-007",
+  "text": "Hi team,\n\nRevenue came in at $9.0M last year. History: no incidents in the past three years. They are based in Florida. We have multi-factor authentication enabled for all staff. Submission for Granite Accounting. A team of 35 people. Nightly offline backups are tested monthly. They are looking for a $1,000,000 limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Accounting",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 9000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-008",
+  "text": "Hi team,\n\nRevenue came in at $9,000,000 last year. They have about 250 employees. They have 3 locations. Submission for Cobalt Law Firm. Address: 410 Main St, Tampa, FL 79508. We do not run edr. They are looking for a $2.0M limit. History: no prior claims or incidents.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Law Firm",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 9000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-009",
+  "text": "Hi team,\n\nMfa is on everywhere. Headcount: 35 staff. Submission for Cobalt Clinic. Backups are encrypted and verified weekly. No endpoint detection tooling yet. History: three incidents since 2023. Annual revenue is $18,000,000. They have 3 locations. They are based in Washington. They are looking for a $2.0M limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Clinic",
+   "industry": "Healthcare",
+   "state": "WA",
+   "revenue": 18000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 3,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-010",
+  "text": "Hi team,\n\nHistory: a single phishing incident last year. Annual revenue is $600k. Address: 410 Main St, Albany, NY 72537. They have 3 locations. Headcount: 8 staff. Backups are encrypted and verified weekly. Submission for Granite Software. We have no gaps in our mfa coverage. Requested coverage: $500,000. We do not run edr.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Software",
+   "industry": "Technology",
+   "state": "NY",
+   "revenue": 600000,
+   "employees": 8,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-011",
+  "text": "Hi team,\n\nWe do not have mfa yet. Annual revenue is $75.0M. Submission for Keystone Logistics. Requested coverage: 10.0 million. We do not currently back up servers. They have about 120 employees. They are based in Florida. History: no incidents in the past three years. They have 3 locations. We run endpoint detection and response on all laptops.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Keystone Logistics",
+   "industry": "Transportation",
+   "state": "FL",
+   "revenue": 75000000,
+   "employees": 120,
+   "mfa": false,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-012",
+  "text": "Hi team,\n\nMfa is on everywhere. We run endpoint detection and response on all laptops. Annual revenue is 4.0 million. They are looking for a $10,000,000 limit. Address: 410 Main St, Albany, NY 78845. History: we had one incident in 2025. Backups are encrypted and verified weekly. A team of 25 people. They have 3 locations. Submission for Copperhead Clinic.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Clinic",
+   "industry": "Healthcare",
+   "state": "NY",
+   "revenue": 4000000,
+   "employees": 25,
+   "mfa": true,
+   "edr": true,
+   "backups": true,
+   "incidents": 1,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-013",
+  "text": "Hi team,\n\nWe do not currently back up servers. A team of forty people. We do not have mfa yet. Requested coverage: $5.0M. Edr is not deployed. History: we had one incident in 2025. Address: 410 Main St, Dayton, OH 78496. Annual revenue is 75.0 million. Submission for Cobalt Manufacturing.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Manufacturing",
+   "industry": "Manufacturing",
+   "state": "OH",
+   "revenue": 75000000,
+   "employees": 40,
+   "mfa": false,
+   "edr": false,
+   "backups": false,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-014",
+  "text": "Hi team,\n\nHistory: three incidents since 2023. Submission for Lone Star Clinic. Headcount: 40 staff. They are based in California. We have multi-factor authentication enabled for all staff. Revenue came in at $75.0M last year. They have 3 locations. They are looking for a 10.0 million limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Lone Star Clinic",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 40,
+   "mfa": true,
+   "edr": null,
+   "backups": null,
+   "incidents": 3,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-015",
+  "text": "Hi team,\n\nThey are looking for a $2,000,000 limit. Policy ref 44812, prior carrier expires in March. History: no incidents in the past three years. Edr is not deployed. Nightly offline backups are tested monthly. Submission for Lone Star Accounting. A team of 120 people. Mfa is not in place. They are based in Washington. Annual revenue is $9.0M.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Lone Star Accounting",
+   "industry": "Professional Services",
+   "state": "WA",
+   "revenue": 9000000,
+   "employees": 120,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-016",
+  "text": "Hi team,\n\nSubmission for Summit Credit Union. Requested coverage: $2.0M. Revenue came in at about 9.0mm last year. History: 3 security incidents in the past 3 years. Headcount: 12 staff. They are based in New York. We have no gaps in our mfa coverage. Edr is not deployed.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Credit Union",
+   "industry": "Financial Services",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": false,
+   "backups": null,
+   "incidents": 3,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-017",
+  "text": "Hi team,\n\nRevenue came in at 9.0 million last year. They are based in Ohio. Submission for Cobalt Construction. We keep tested backups offsite. We have multi-factor authentication enabled for all staff. Headcount: 35 staff. History: two incidents in the last three years. Founded in 1998, two offices. Requested coverage: two million dollars.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 9000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": 2,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-018",
+  "text": "Hi team,\n\nA team of 250 people. Requested coverage: $2.0M. Revenue came in at $32,000,000 last year. Address: 410 Main St, Austin, TX 71983. Backups are not tested. Submission for Granite Credit Union. We have no gaps in our mfa coverage.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Credit Union",
+   "industry": "Financial Services",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": null,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-019",
+  "text": "Hi team,\n\nMfa is not in place. Revenue came in at $75.0M last year. We do not run edr. Backups are encrypted and verified weekly. Policy ref 44812, prior carrier expires in March. History: 3 security incidents in the past 3 years. They have about 250 employees. They are looking for a about 1.0mm limit. Submission for Pinecrest Dental Group. They are based in California.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Dental Group",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 250,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 3,
+   "limit": 1000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-020",
+  "text": "Hi team,\n\nWe do not currently back up servers. They are based in Florida. Revenue came in at about 18.0mm last year. Mfa is not in place. History: we had one incident in 2025. Submission for Pinecrest Credit Union. Headcount: 250 staff. Requested coverage: $500,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Credit Union",
+   "industry": "Financial Services",
+   "state": "FL",
+   "revenue": 18000000,
+   "employees": 250,
+   "mfa": false,
+   "edr": null,
+   "backups": false,
+   "incidents": 1,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-021",
+  "text": "Hi team,\n\nSubmission for Atlas Accounting. Requested coverage: $1,000,000. No endpoint detection tooling yet. They are based in Texas. History: a single phishing incident last year. Annual revenue is 75.0 million. We have no offline backups. A team of sixty people. Policy ref 44812, prior carrier expires in March.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Atlas Accounting",
+   "industry": "Professional Services",
+   "state": "TX",
+   "revenue": 75000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 1,
+   "limit": 1000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-022",
+  "text": "Hi team,\n\nWe have no gaps in our mfa coverage. They have about 35 employees. History: no incidents in the past three years. They are based in Ohio. Policy ref 44812, prior carrier expires in March. Submission for Cobalt Construction. They are looking for a 10.0 million limit. Nightly offline backups are tested monthly. No endpoint detection tooling yet. Annual revenue is 18.0 million.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-023",
+  "text": "Hi team,\n\nSubmission for Copperhead Logistics. Nightly offline backups are tested monthly. Annual revenue is $32,000,000. They are looking for a 10.0 million limit. We have multi-factor authentication enabled for all staff. Address: 410 Main St, Albany, NY 71659. Headcount: 120 staff. No endpoint detection tooling yet.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Logistics",
+   "industry": "Transportation",
+   "state": "NY",
+   "revenue": 32000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-024",
+  "text": "Hi team,\n\nAnnual revenue is about 18.0mm. They are looking for a $1.0M limit. Policy ref 44812, prior carrier expires in March. A team of 120 people. Backups are not tested. Address: 410 Main St, Fresno, CA 76057. Submission for Prairie Credit Union.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Credit Union",
+   "industry": "Financial Services",
+   "state": "CA",
+   "revenue": 18000000,
+   "employees": 120,
+   "mfa": null,
+   "edr": null,
+   "backups": false,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-025",
+  "text": "Hi team,\n\nThey are looking for a $5,000,000 limit. History: no prior claims or incidents. Address: 410 Main St, Fresno, CA 79536. They have about 40 employees. Submission for Lone Star Clinic. Revenue came in at 32.0 million last year. We are evaluating edr vendors. Mfa is not in place. Founded in 1998, two offices.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Lone Star Clinic",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 32000000,
+   "employees": 40,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-026",
+  "text": "Hi team,\n\nA team of forty people. History: three incidents since 2023. Nightly offline backups are tested monthly. Mfa is not in place. Edr is deployed on every endpoint. Submission for Copperhead Clinic. They are looking for a $500k limit. Revenue came in at $600k last year. Address: 410 Main St, Dayton, OH 72150.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Clinic",
+   "industry": "Healthcare",
+   "state": "OH",
+   "revenue": 600000,
+   "employees": 40,
+   "mfa": false,
+   "edr": true,
+   "backups": true,
+   "incidents": 3,
+   "limit": 500000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-027",
+  "text": "Hi team,\n\nAnnual revenue is $2,000,000. We do not run edr. History: no prior claims or incidents. Address: 410 Main St, Albany, NY 76121. A team of sixty people. Submission for Harbor Software. They are looking for a $10.0M limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Software",
+   "industry": "Technology",
+   "state": "NY",
+   "revenue": 2000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-028",
+  "text": "Hi team,\n\nAnnual revenue is four million dollars. They are looking for a $10,000,000 limit. Address: 410 Main St, Fresno, CA 71430. We do not run edr. We haven't rolled out multi-factor authentication. Submission for Meridian Retail. A team of 35 people. Policy ref 44812, prior carrier expires in March.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Retail",
+   "industry": "Retail",
+   "state": "CA",
+   "revenue": 4000000,
+   "employees": 35,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-029",
+  "text": "Hi team,\n\nWe do not run edr. A team of 25 people. History: we had one incident in 2025. Revenue came in at $4,000,000 last year. We haven't rolled out multi-factor authentication. Nightly offline backups are tested monthly. They are based in Texas. Requested coverage: 1.0 million. Submission for Northgate Manufacturing.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Manufacturing",
+   "industry": "Manufacturing",
+   "state": "TX",
+   "revenue": 4000000,
+   "employees": 25,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-030",
+  "text": "Hi team,\n\nThey have about 250 employees. Revenue came in at $600,000 last year. Submission for Keystone Accounting. Edr is deployed on every endpoint. They are looking for a about 10.0mm limit. No mfa at this time. Nightly offline backups are tested monthly. They are based in Washington. History: 3 security incidents in the past 3 years.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Keystone Accounting",
+   "industry": "Professional Services",
+   "state": "WA",
+   "revenue": 600000,
+   "employees": 250,
+   "mfa": false,
+   "edr": true,
+   "backups": true,
+   "incidents": 3,
+   "limit": 10000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-031",
+  "text": "Hi team,\n\nHistory: two incidents in the last three years. Address: 410 Main St, Dayton, OH 71310. Annual revenue is $75,000,000. They are looking for a $500,000 limit. Headcount: 60 staff. We are evaluating edr vendors. Policy ref 44812, prior carrier expires in March. Backups are encrypted and verified weekly. Submission for Copperhead Manufacturing.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Manufacturing",
+   "industry": "Manufacturing",
+   "state": "OH",
+   "revenue": 75000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 500000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-032",
+  "text": "Hi team,\n\nNightly offline backups are tested monthly. No mfa at this time. Headcount: 8 staff. Founded in 1998, two offices. History: 2 incidents since 2023. We are evaluating edr vendors. They are looking for a $1.0M limit. Submission for Meridian Credit Union. Annual revenue is 32.0 million. They are based in Texas.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Credit Union",
+   "industry": "Financial Services",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 8,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 1000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-033",
+  "text": "Hi team,\n\nSubmission for Lone Star Retail. Annual revenue is 4.0 million. They are based in Ohio. History: 3 security incidents in the past 3 years. Headcount: 25 staff. Requested coverage: $500k. All devices have edr installed. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Lone Star Retail",
+   "industry": "Retail",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 25,
+   "mfa": null,
+   "edr": true,
+   "backups": null,
+   "incidents": 3,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-034",
+  "text": "Hi team,\n\nAddress: 410 Main St, Dayton, OH 74683. Requested coverage: five million dollars. Submission for Ironwood Logistics. Headcount: 8 staff. We do not currently back up servers. Annual revenue is $18.0M. We have no gaps in our mfa coverage. No endpoint detection tooling yet. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Logistics",
+   "industry": "Transportation",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 8,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-035",
+  "text": "Hi team,\n\nSubmission for Meridian Software. Address: 410 Main St, Austin, TX 73048. Annual revenue is about 32.0mm. Requested coverage: $10,000,000. Edr is not deployed. We haven't rolled out multi-factor authentication. A team of 35 people.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Software",
+   "industry": "Technology",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 35,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-036",
+  "text": "Hi team,\n\nAnnual revenue is 2.0 million. Submission for Cobalt Construction. Requested coverage: $2.0M. History: 3 security incidents in the past 3 years. They have about 8 employees. Address: 410 Main St, Dayton, OH 74997.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 2000000,
+   "employees": 8,
+   "mfa": null,
+   "edr": null,
+   "backups": null,
+   "incidents": 3,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-037",
+  "text": "Hi team,\n\nThey are looking for a $2,000,000 limit. Headcount: 35 staff. Revenue came in at $600,000 last year. They are based in Texas. We run endpoint detection and response on all laptops. Submission for Copperhead Logistics. History: three incidents since 2023.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Logistics",
+   "industry": "Transportation",
+   "state": "TX",
+   "revenue": 600000,
+   "employees": 35,
+   "mfa": null,
+   "edr": true,
+   "backups": null,
+   "incidents": 3,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-038",
+  "text": "Hi team,\n\nAnnual revenue is $600,000. They are looking for a about 5.0mm limit. Nightly offline backups are tested monthly. We are evaluating edr vendors. History: 2 incidents since 2023. A team of 12 people. Submission for Pinecrest Accounting. Address: 410 Main St, Fresno, CA 72631. Mfa is planned for next quarter.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Accounting",
+   "industry": "Professional Services",
+   "state": "CA",
+   "revenue": 600000,
+   "employees": 12,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 5000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-039",
+  "text": "Hi team,\n\nHistory: two incidents in the last three years. Address: 410 Main St, Tampa, FL 74709. No endpoint detection tooling yet. Mfa is on everywhere. Annual revenue is $2,000,000. A team of 8 people. We do not currently back up servers. Submission for Granite Logistics. Requested coverage: $500k.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Logistics",
+   "industry": "Transportation",
+   "state": "FL",
+   "revenue": 2000000,
+   "employees": 8,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 2,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-040",
+  "text": "Hi team,\n\nSubmission for Prairie Accounting. Requested coverage: $10,000,000. Revenue came in at two million dollars last year. A team of sixty people. History: no prior claims or incidents. We do not currently back up servers. We are evaluating edr vendors. Mfa is planned for next quarter. They are based in New York.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Accounting",
+   "industry": "Professional Services",
+   "state": "NY",
+   "revenue": 2000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-041",
+  "text": "Hi team,\n\nHistory: a single phishing incident last year. Revenue came in at $9,000,000 last year. A team of sixty people. We keep tested backups offsite. Mfa is not in place. They are based in Florida. Submission for Cobalt Dental Group. They are looking for a five million dollars limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Dental Group",
+   "industry": "Healthcare",
+   "state": "FL",
+   "revenue": 9000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": null,
+   "backups": true,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-042",
+  "text": "Hi team,\n\nThey are looking for a $500k limit. They have 3 locations. History: no incidents in the past three years. Annual revenue is $4,000,000. They have about 250 employees. Submission for Ironwood Dental Group. They are based in Washington. We do not currently back up servers. We have no gaps in our mfa coverage. All devices have edr installed.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Dental Group",
+   "industry": "Healthcare",
+   "state": "WA",
+   "revenue": 4000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-043",
+  "text": "Hi team,\n\nThey are based in Ohio. Requested coverage: 5.0 million. Headcount: 8 staff. Submission for Copperhead Law Firm. They have 3 locations. We have multi-factor authentication enabled for all staff. History: two incidents in the last three years. Annual revenue is 9.0 million.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Law Firm",
+   "industry": "Professional Services",
+   "state": "OH",
+   "revenue": 9000000,
+   "employees": 8,
+   "mfa": true,
+   "edr": null,
+   "backups": null,
+   "incidents": 2,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-044",
+  "text": "Hi team,\n\nWe run endpoint detection and response on all laptops. We have multi-factor authentication enabled for all staff. They are based in Texas. We do not currently back up servers. Submission for Beacon Construction. History: 3 security incidents in the past 3 years. They are looking for a $500k limit. They have about 120 employees. Policy ref 44812, prior carrier expires in March. Revenue came in at 4.0 million last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Construction",
+   "industry": "Construction",
+   "state": "TX",
+   "revenue": 4000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": true,
+   "backups": false,
+   "incidents": 3,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-045",
+  "text": "Hi team,\n\nAnnual revenue is $75,000,000. They are looking for a 10.0 million limit. Nightly offline backups are tested monthly. Address: 410 Main St, Fresno, CA 73216. Submission for Cobalt Manufacturing. Mfa is not in place. A team of 25 people. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Manufacturing",
+   "industry": "Manufacturing",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 25,
+   "mfa": false,
+   "edr": null,
+   "backups": true,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-046",
+  "text": "Hi team,\n\nThey have 3 locations. Submission for Falcon Construction. Mfa is not in place. Annual revenue is about 9.0mm. No endpoint detection tooling yet. Nightly offline backups are tested monthly. A team of sixty people. They are looking for a $500,000 limit. Address: 410 Main St, Austin, TX 72113.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Construction",
+   "industry": "Construction",
+   "state": "TX",
+   "revenue": 9000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": null,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-047",
+  "text": "Hi team,\n\nRevenue came in at 18.0 million last year. They are based in Washington. Founded in 1998, two offices. A team of 250 people. Submission for Bluebonnet Credit Union. Requested coverage: $2,000,000. We keep tested backups offsite.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Bluebonnet Credit Union",
+   "industry": "Financial Services",
+   "state": "WA",
+   "revenue": 18000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": null,
+   "backups": true,
+   "incidents": null,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-048",
+  "text": "Hi team,\n\nSubmission for Evergreen Logistics. History: no prior claims or incidents. They are based in Washington. We have no gaps in our mfa coverage. Edr is not deployed. Policy ref 44812, prior carrier expires in March. Nightly offline backups are tested monthly. Revenue came in at $32.0M last year. They are looking for a $5,000,000 limit. A team of sixty people.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Evergreen Logistics",
+   "industry": "Transportation",
+   "state": "WA",
+   "revenue": 32000000,
+   "employees": 60,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-049",
+  "text": "Hi team,\n\nThey are based in New York. They have about 60 employees. They are looking for a about 1.0mm limit. Backups are not tested. We have multi-factor authentication enabled for all staff. Annual revenue is $9.0M. Submission for Prairie Logistics. History: we had one incident in 2025.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Logistics",
+   "industry": "Transportation",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 60,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": 1,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-050",
+  "text": "Hi team,\n\nSubmission for Falcon Retail. Backups are not tested. History: 2 incidents since 2023. They have about 12 employees. Annual revenue is $32,000,000. Founded in 1998, two offices. Address: 410 Main St, Tampa, FL 72960. They are looking for a $500k limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Retail",
+   "industry": "Retail",
+   "state": "FL",
+   "revenue": 32000000,
+   "employees": 12,
+   "mfa": null,
+   "edr": null,
+   "backups": false,
+   "incidents": 2,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-051",
+  "text": "Hi team,\n\nAddress: 410 Main St, Dayton, OH 72521. We do not have mfa yet. They have 3 locations. They are looking for a five million dollars limit. Nightly offline backups are tested monthly. A team of forty people. History: no incidents in the past three years. Submission for Meridian Logistics. Annual revenue is about 2.0mm.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Logistics",
+   "industry": "Transportation",
+   "state": "OH",
+   "revenue": 2000000,
+   "employees": 40,
+   "mfa": false,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-052",
+  "text": "Hi team,\n\nWe do not run edr. History: no prior claims or incidents. We keep tested backups offsite. Submission for Beacon Dental Group. Revenue came in at $75,000,000 last year. Founded in 1998, two offices. A team of 25 people. Requested coverage: about 2.0mm. They are based in California.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Dental Group",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 25,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-053",
+  "text": "Hi team,\n\nWe have no gaps in our mfa coverage. Revenue came in at $18.0M last year. Edr is deployed on every endpoint. Requested coverage: $1,000,000. History: no prior claims or incidents. They are based in California. Backups are not tested. Submission for Ironwood Dental Group. They have about 35 employees. Policy ref 44812, prior carrier expires in March.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Dental Group",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 18000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-054",
+  "text": "Hi team,\n\nThey are based in New York. We do not have mfa yet. A team of 8 people. History: 3 security incidents in the past 3 years. Requested coverage: $10.0M. Annual revenue is nine million dollars. Submission for Harbor Accounting. Nightly offline backups are tested monthly. Founded in 1998, two offices.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Accounting",
+   "industry": "Professional Services",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 8,
+   "mfa": false,
+   "edr": null,
+   "backups": true,
+   "incidents": 3,
+   "limit": 10000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-055",
+  "text": "Hi team,\n\nWe do not currently back up servers. We are evaluating edr vendors. They have 3 locations. They are based in Texas. Submission for Keystone Retail. Requested coverage: about 10.0mm. Annual revenue is about 32.0mm. Headcount: 120 staff. History: one ransomware incident in 2024.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Keystone Retail",
+   "industry": "Retail",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 120,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 1,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-056",
+  "text": "Hi team,\n\nNightly offline backups are tested monthly. Submission for Beacon Law Firm. Annual revenue is $4,000,000. A team of 35 people. Policy ref 44812, prior carrier expires in March. They are looking for a 1.0 million limit. They are based in New York. History: 3 security incidents in the past 3 years.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Law Firm",
+   "industry": "Professional Services",
+   "state": "NY",
+   "revenue": 4000000,
+   "employees": 35,
+   "mfa": null,
+   "edr": null,
+   "backups": true,
+   "incidents": 3,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-057",
+  "text": "Hi team,\n\nWe run endpoint detection and response on all laptops. Submission for Cobalt Dental Group. Annual revenue is $600,000. We do not currently back up servers. Address: 410 Main St, Albany, NY 72973. They are looking for a $2.0M limit. History: no prior claims or incidents. They have about 12 employees.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Dental Group",
+   "industry": "Healthcare",
+   "state": "NY",
+   "revenue": 600000,
+   "employees": 12,
+   "mfa": null,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-058",
+  "text": "Hi team,\n\nPolicy ref 44812, prior carrier expires in March. Submission for Meridian Law Firm. Address: 410 Main St, Austin, TX 76660. We have no gaps in our mfa coverage. We are evaluating edr vendors. Backups are encrypted and verified weekly. History: no prior claims or incidents. Annual revenue is $32,000,000. They have about 120 employees. They are looking for a $10.0M limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Law Firm",
+   "industry": "Professional Services",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-059",
+  "text": "Hi team,\n\nHeadcount: 12 staff. History: no prior claims or incidents. Address: 410 Main St, Tacoma, WA 72163. Annual revenue is $4,000,000. Mfa is enforced on all accounts. They have 3 locations. Requested coverage: $5.0M. We run endpoint detection and response on all laptops. Submission for Cedar Ridge Manufacturing.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Manufacturing",
+   "industry": "Manufacturing",
+   "state": "WA",
+   "revenue": 4000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": true,
+   "backups": null,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-060",
+  "text": "Hi team,\n\nNightly offline backups are tested monthly. Headcount: 35 staff. Annual revenue is $600k. We have multi-factor authentication enabled for all staff. History: we had one incident in 2025. Policy ref 44812, prior carrier expires in March. Edr is not deployed. Submission for Summit Construction. They are based in Texas. Requested coverage: $500,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Construction",
+   "industry": "Construction",
+   "state": "TX",
+   "revenue": 600000,
+   "employees": 35,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-061",
+  "text": "Hi team,\n\nHeadcount: 25 staff. Requested coverage: $1,000,000. Submission for Cedar Ridge Manufacturing. They have 3 locations. Address: 410 Main St, Tampa, FL 79554. We keep tested backups offsite. Revenue came in at about 75.0mm last year. Mfa is enforced on all accounts. History: no incidents in the past three years. Edr is not deployed.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Manufacturing",
+   "industry": "Manufacturing",
+   "state": "FL",
+   "revenue": 75000000,
+   "employees": 25,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-062",
+  "text": "Hi team,\n\nFounded in 1998, two offices. They are looking for a $5.0M limit. Address: 410 Main St, Austin, TX 77617. They have about 25 employees. We do not currently back up servers. Submission for Granite Software. Revenue came in at 32.0 million last year. We are evaluating edr vendors.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Software",
+   "industry": "Technology",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 25,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-063",
+  "text": "Hi team,\n\nEdr is not deployed. Revenue came in at $600k last year. History: no prior claims or incidents. We keep tested backups offsite. Headcount: 60 staff. Address: 410 Main St, Albany, NY 79336. Submission for Lone Star Accounting. Requested coverage: $1,000,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Lone Star Accounting",
+   "industry": "Professional Services",
+   "state": "NY",
+   "revenue": 600000,
+   "employees": 60,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-064",
+  "text": "Hi team,\n\nHistory: we had one incident in 2025. Revenue came in at $75,000,000 last year. Policy ref 44812, prior carrier expires in March. A team of 120 people. They are looking for a 5.0 million limit. Address: 410 Main St, Fresno, CA 79254. We run endpoint detection and response on all laptops. Submission for Copperhead Manufacturing.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Manufacturing",
+   "industry": "Manufacturing",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 120,
+   "mfa": null,
+   "edr": true,
+   "backups": null,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-065",
+  "text": "Hi team,\n\nPolicy ref 44812, prior carrier expires in March. They are based in Washington. They are looking for a about 10.0mm limit. We do not run edr. A team of 250 people. Submission for Bluebonnet Accounting. Nightly offline backups are tested monthly. Annual revenue is $18,000,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Bluebonnet Accounting",
+   "industry": "Professional Services",
+   "state": "WA",
+   "revenue": 18000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-066",
+  "text": "Hi team,\n\nAnnual revenue is 4.0 million. Submission for Harbor Accounting. History: no incidents in the past three years. Requested coverage: 5.0 million. We keep tested backups offsite. We have no gaps in our mfa coverage. Policy ref 44812, prior carrier expires in March. Address: 410 Main St, Dayton, OH 73511. Headcount: 40 staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Accounting",
+   "industry": "Professional Services",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 40,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-067",
+  "text": "Hi team,\n\nWe have multi-factor authentication enabled for all staff. They are looking for a $10,000,000 limit. We have no offline backups. Submission for Cedar Ridge Software. They have about 60 employees. Address: 410 Main St, Austin, TX 77457. Annual revenue is $32.0M. We do not run edr. History: 2 incidents since 2023.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Software",
+   "industry": "Technology",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 60,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-068",
+  "text": "Hi team,\n\nSubmission for Summit Law Firm. Annual revenue is four million dollars. Requested coverage: $1.0M. Policy ref 44812, prior carrier expires in March. Edr is not deployed. We have no gaps in our mfa coverage. Headcount: 250 staff. They are based in Ohio. We keep tested backups offsite.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Law Firm",
+   "industry": "Professional Services",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-069",
+  "text": "Hi team,\n\nNightly offline backups are tested monthly. We do not run edr. A team of 120 people. They have 3 locations. Submission for Harbor Construction. Requested coverage: $500k. Annual revenue is 32.0 million. Address: 410 Main St, Austin, TX 75797. Mfa is not in place. History: no prior claims or incidents.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Construction",
+   "industry": "Construction",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 120,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-070",
+  "text": "Hi team,\n\nThey have 3 locations. We haven't rolled out multi-factor authentication. We keep tested backups offsite. They have about 8 employees. History: 2 incidents since 2023. Submission for Northgate Logistics. Annual revenue is nine million dollars. Address: 410 Main St, Tampa, FL 72174. All devices have edr installed. They are looking for a $10,000,000 limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Logistics",
+   "industry": "Transportation",
+   "state": "FL",
+   "revenue": 9000000,
+   "employees": 8,
+   "mfa": false,
+   "edr": true,
+   "backups": true,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-071",
+  "text": "Hi team,\n\nBackups are encrypted and verified weekly. They are based in Texas. Submission for Harbor Logistics. Revenue came in at 32.0 million last year. Policy ref 44812, prior carrier expires in March. They are looking for a $10,000,000 limit. No mfa at this time. We are evaluating edr vendors. They have about 25 employees.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Logistics",
+   "industry": "Transportation",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 25,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-072",
+  "text": "Hi team,\n\nA team of forty people. Submission for Meridian Credit Union. Backups are not tested. Policy ref 44812, prior carrier expires in March. Annual revenue is two million dollars. Requested coverage: 10.0 million. Address: 410 Main St, Tampa, FL 71189. Edr is not deployed.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Credit Union",
+   "industry": "Financial Services",
+   "state": "FL",
+   "revenue": 2000000,
+   "employees": 40,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-073",
+  "text": "Hi team,\n\nHistory: no prior claims or incidents. We do not run edr. We have no gaps in our mfa coverage. Revenue came in at $2,000,000 last year. Submission for Meridian Construction. Requested coverage: $1.0M. Policy ref 44812, prior carrier expires in March. Address: 410 Main St, Tacoma, WA 77082. A team of forty people.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Meridian Construction",
+   "industry": "Construction",
+   "state": "WA",
+   "revenue": 2000000,
+   "employees": 40,
+   "mfa": true,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-074",
+  "text": "Hi team,\n\nEdr is not deployed. Submission for Atlas Software. They are based in New York. Annual revenue is 9.0 million. They are looking for a about 10.0mm limit. A team of 250 people. Founded in 1998, two offices.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Atlas Software",
+   "industry": "Technology",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": false,
+   "backups": null,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-075",
+  "text": "Hi team,\n\nHeadcount: 60 staff. We keep tested backups offsite. History: three incidents since 2023. Mfa is planned for next quarter. Policy ref 44812, prior carrier expires in March. Requested coverage: $500k. Address: 410 Main St, Fresno, CA 78314. Submission for Summit Software. Annual revenue is about 75.0mm.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Software",
+   "industry": "Technology",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": null,
+   "backups": true,
+   "incidents": 3,
+   "limit": 500000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-076",
+  "text": "Hi team,\n\nThey have 3 locations. We keep tested backups offsite. Address: 410 Main St, Fresno, CA 79468. Requested coverage: about 5.0mm. Annual revenue is 32.0 million. Submission for Copperhead Dental Group. Headcount: 60 staff. History: 2 incidents since 2023.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Dental Group",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 32000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": null,
+   "backups": true,
+   "incidents": 2,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-077",
+  "text": "Hi team,\n\nRevenue came in at $18,000,000 last year. They are looking for a 1.0 million limit. Edr is not deployed. Policy ref 44812, prior carrier expires in March. Mfa is planned for next quarter. Nightly offline backups are tested monthly. Headcount: 250 staff. History: two incidents in the last three years. Address: 410 Main St, Austin, TX 75281. Submission for Granite Retail.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Retail",
+   "industry": "Retail",
+   "state": "TX",
+   "revenue": 18000000,
+   "employees": 250,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 1000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-078",
+  "text": "Hi team,\n\nThey are looking for a $2,000,000 limit. Annual revenue is about 4.0mm. Policy ref 44812, prior carrier expires in March. History: three incidents since 2023. Submission for Beacon Credit Union. They have about 8 employees. Address: 410 Main St, Austin, TX 75948.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Credit Union",
+   "industry": "Financial Services",
+   "state": "TX",
+   "revenue": 4000000,
+   "employees": 8,
+   "mfa": null,
+   "edr": null,
+   "backups": null,
+   "incidents": 3,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-079",
+  "text": "Hi team,\n\nWe are evaluating edr vendors. Submission for Summit Software. Mfa is on everywhere. A team of 12 people. Nightly offline backups are tested monthly. Policy ref 44812, prior carrier expires in March. History: two incidents in the last three years. They are looking for a 10.0 million limit. Revenue came in at about 4.0mm last year. They are based in California.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Software",
+   "industry": "Technology",
+   "state": "CA",
+   "revenue": 4000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-080",
+  "text": "Hi team,\n\nSubmission for Northgate Law Firm. Edr is deployed on every endpoint. Policy ref 44812, prior carrier expires in March. Headcount: 40 staff. Annual revenue is $9.0M. Backups are not tested. No mfa at this time. Requested coverage: $500,000. Address: 410 Main St, Tacoma, WA 77813. History: no incidents in the past three years.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Law Firm",
+   "industry": "Professional Services",
+   "state": "WA",
+   "revenue": 9000000,
+   "employees": 40,
+   "mfa": false,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-081",
+  "text": "Hi team,\n\nPolicy ref 44812, prior carrier expires in March. We keep tested backups offsite. Revenue came in at $9.0M last year. Requested coverage: $2,000,000. History: no prior claims or incidents. Headcount: 120 staff. They are based in Ohio. Submission for Cedar Ridge Credit Union. We have multi-factor authentication enabled for all staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Credit Union",
+   "industry": "Financial Services",
+   "state": "OH",
+   "revenue": 9000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-082",
+  "text": "Hi team,\n\nHeadcount: 40 staff. We run endpoint detection and response on all laptops. Submission for Harbor Clinic. Backups are not tested. Requested coverage: $500k. History: a single phishing incident last year. They are based in New York. Annual revenue is $4,000,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Clinic",
+   "industry": "Healthcare",
+   "state": "NY",
+   "revenue": 4000000,
+   "employees": 40,
+   "mfa": null,
+   "edr": true,
+   "backups": false,
+   "incidents": 1,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-083",
+  "text": "Hi team,\n\nSubmission for Harbor Construction. History: no prior claims or incidents. They are based in Washington. We keep tested backups offsite. Policy ref 44812, prior carrier expires in March. Annual revenue is $4,000,000. We are evaluating edr vendors. A team of forty people. They are looking for a about 10.0mm limit. We have multi-factor authentication enabled for all staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Construction",
+   "industry": "Construction",
+   "state": "WA",
+   "revenue": 4000000,
+   "employees": 40,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-084",
+  "text": "Hi team,\n\nPolicy ref 44812, prior carrier expires in March. Address: 410 Main St, Dayton, OH 72421. We keep tested backups offsite. We do not have mfa yet. They are looking for a $10.0M limit. They have about 60 employees. Revenue came in at $18.0M last year. Submission for Cobalt Logistics. History: 3 security incidents in the past 3 years. No endpoint detection tooling yet.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Logistics",
+   "industry": "Transportation",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": false,
+   "backups": true,
+   "incidents": 3,
+   "limit": 10000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-085",
+  "text": "Hi team,\n\nAnnual revenue is about 75.0mm. They are looking for a $1,000,000 limit. Submission for Summit Clinic. History: one ransomware incident in 2024. Edr is deployed on every endpoint. Headcount: 250 staff. Address: 410 Main St, Fresno, CA 74025. Backups are encrypted and verified weekly. Founded in 1998, two offices.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Clinic",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 75000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": true,
+   "backups": true,
+   "incidents": 1,
+   "limit": 1000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-086",
+  "text": "Hi team,\n\nWe do not run edr. Headcount: 250 staff. They are looking for a $10,000,000 limit. Mfa is planned for next quarter. Submission for Falcon Software. They have 3 locations. Address: 410 Main St, Tampa, FL 71183. Annual revenue is $2.0M.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Software",
+   "industry": "Technology",
+   "state": "FL",
+   "revenue": 2000000,
+   "employees": 250,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": null,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-087",
+  "text": "Hi team,\n\nMfa is planned for next quarter. They are looking for a $2.0M limit. History: no incidents in the past three years. Submission for Evergreen Credit Union. We are evaluating edr vendors. Annual revenue is nine million dollars. Founded in 1998, two offices. Address: 410 Main St, Albany, NY 72438. A team of 250 people.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Evergreen Credit Union",
+   "industry": "Financial Services",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 250,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-088",
+  "text": "Hi team,\n\nThey are based in Ohio. Annual revenue is about 9.0mm. Submission for Summit Construction. Policy ref 44812, prior carrier expires in March. Headcount: 250 staff. They are looking for a about 10.0mm limit. History: two incidents in the last three years. No endpoint detection tooling yet. Backups are not tested.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 9000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-089",
+  "text": "Hi team,\n\nAddress: 410 Main St, Fresno, CA 75622. Backups are not tested. No mfa at this time. History: no prior claims or incidents. Policy ref 44812, prior carrier expires in March. A team of sixty people. Annual revenue is about 9.0mm. Requested coverage: about 2.0mm. Submission for Granite Clinic.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Clinic",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 9000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": null,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-090",
+  "text": "Hi team,\n\nThey are looking for a two million dollars limit. Address: 410 Main St, Albany, NY 72834. We have no gaps in our mfa coverage. Submission for Prairie Logistics. Annual revenue is $18.0M. History: no incidents in the past three years. Founded in 1998, two offices. Edr is not deployed. Headcount: 25 staff. Backups are not tested.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Logistics",
+   "industry": "Transportation",
+   "state": "NY",
+   "revenue": 18000000,
+   "employees": 25,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-091",
+  "text": "Hi team,\n\nSubmission for Ironwood Credit Union. Annual revenue is about 32.0mm. They are based in Florida. They are looking for a $2.0M limit. We are evaluating edr vendors. We keep tested backups offsite. They have about 60 employees. History: two incidents in the last three years.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Credit Union",
+   "industry": "Financial Services",
+   "state": "FL",
+   "revenue": 32000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-092",
+  "text": "Hi team,\n\nAddress: 410 Main St, Dayton, OH 72628. Requested coverage: 10.0 million. We have multi-factor authentication enabled for all staff. Edr is deployed on every endpoint. History: a single phishing incident last year. A team of 250 people. Revenue came in at $32.0M last year. They have 3 locations. Submission for Cedar Ridge Construction.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 32000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": true,
+   "backups": null,
+   "incidents": 1,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-093",
+  "text": "Hi team,\n\nHistory: no incidents in the past three years. Annual revenue is 9.0 million. Address: 410 Main St, Fresno, CA 79117. We run endpoint detection and response on all laptops. Requested coverage: $10,000,000. Backups are not tested. Submission for Atlas Clinic. Headcount: 60 staff. We do not have mfa yet.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Atlas Clinic",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 9000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-094",
+  "text": "Hi team,\n\nSubmission for Bluebonnet Clinic. Headcount: 12 staff. They are looking for a $2.0M limit. They are based in New York. Mfa is enforced on all accounts. We do not currently back up servers. Annual revenue is about 9.0mm. Founded in 1998, two offices. History: no prior claims or incidents.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Bluebonnet Clinic",
+   "industry": "Healthcare",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-095",
+  "text": "Hi team,\n\nWe keep tested backups offsite. Annual revenue is $2,000,000. History: we had one incident in 2025. Address: 410 Main St, Fresno, CA 78182. Headcount: 60 staff. Submission for Pinecrest Law Firm. Requested coverage: $500,000. We do not run edr. We have multi-factor authentication enabled for all staff. Policy ref 44812, prior carrier expires in March.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Law Firm",
+   "industry": "Professional Services",
+   "state": "CA",
+   "revenue": 2000000,
+   "employees": 60,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-096",
+  "text": "Hi team,\n\nAnnual revenue is $600,000. Headcount: 35 staff. Requested coverage: $10.0M. Edr is not deployed. Backups are not tested. Mfa is planned for next quarter. Submission for Falcon Clinic. Address: 410 Main St, Austin, TX 78377. History: 2 incidents since 2023.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Clinic",
+   "industry": "Healthcare",
+   "state": "TX",
+   "revenue": 600000,
+   "employees": 35,
+   "mfa": false,
+   "edr": false,
+   "backups": false,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-097",
+  "text": "Hi team,\n\nWe have no offline backups. Requested coverage: five million dollars. Revenue came in at $18.0M last year. They have 3 locations. History: we had one incident in 2025. Submission for Prairie Law Firm. They are based in Texas. Headcount: 35 staff. We have multi-factor authentication enabled for all staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Law Firm",
+   "industry": "Professional Services",
+   "state": "TX",
+   "revenue": 18000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-098",
+  "text": "Hi team,\n\nWe keep tested backups offsite. They are based in California. They are looking for a $1,000,000 limit. All devices have edr installed. Headcount: 250 staff. Submission for Falcon Software. History: no prior claims or incidents. Policy ref 44812, prior carrier expires in March. Revenue came in at about 2.0mm last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Software",
+   "industry": "Technology",
+   "state": "CA",
+   "revenue": 2000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": true,
+   "backups": true,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-099",
+  "text": "Hi team,\n\nThey have about 12 employees. Submission for Granite Credit Union. Annual revenue is $9.0M. They are based in New York. They are looking for a 1.0 million limit. Policy ref 44812, prior carrier expires in March. We have no offline backups. Mfa is enforced on all accounts.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Credit Union",
+   "industry": "Financial Services",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-100",
+  "text": "Hi team,\n\nWe do not run edr. Headcount: 35 staff. We have multi-factor authentication enabled for all staff. History: no prior claims or incidents. Requested coverage: $500,000. Submission for Atlas Logistics. They are based in New York. Revenue came in at $75.0M last year. We have no offline backups.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Atlas Logistics",
+   "industry": "Transportation",
+   "state": "NY",
+   "revenue": 75000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-101",
+  "text": "Hi team,\n\nHistory: no prior claims or incidents. Mfa is enforced on all accounts. Requested coverage: $500k. Submission for Summit Accounting. A team of 35 people. We do not run edr. They are based in Washington. Revenue came in at about 4.0mm last year. We do not currently back up servers.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Accounting",
+   "industry": "Professional Services",
+   "state": "WA",
+   "revenue": 4000000,
+   "employees": 35,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-102",
+  "text": "Hi team,\n\nRequested coverage: $500,000. Edr is not deployed. Founded in 1998, two offices. Annual revenue is $4,000,000. No mfa at this time. We do not currently back up servers. Headcount: 40 staff. Submission for Summit Construction. Address: 410 Main St, Dayton, OH 76412.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 40,
+   "mfa": false,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-103",
+  "text": "Hi team,\n\nAll devices have edr installed. No mfa at this time. They are based in Florida. They are looking for a $1.0M limit. We keep tested backups offsite. History: a single phishing incident last year. They have 3 locations. Headcount: 8 staff. Submission for Harbor Dental Group. Revenue came in at $75,000,000 last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Dental Group",
+   "industry": "Healthcare",
+   "state": "FL",
+   "revenue": 75000000,
+   "employees": 8,
+   "mfa": false,
+   "edr": true,
+   "backups": true,
+   "incidents": 1,
+   "limit": 1000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-104",
+  "text": "Hi team,\n\nAnnual revenue is about 18.0mm. They have about 250 employees. Address: 410 Main St, Tampa, FL 77279. They are looking for a $1,000,000 limit. Backups are not tested. All devices have edr installed. Policy ref 44812, prior carrier expires in March. History: no prior claims or incidents. Submission for Cobalt Law Firm.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cobalt Law Firm",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 18000000,
+   "employees": 250,
+   "mfa": null,
+   "edr": true,
+   "backups": false,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-105",
+  "text": "Hi team,\n\nNo endpoint detection tooling yet. Revenue came in at $600k last year. Founded in 1998, two offices. History: no incidents in the past three years. Requested coverage: 5.0 million. They are based in Texas. Submission for Atlas Accounting. A team of 12 people.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Atlas Accounting",
+   "industry": "Professional Services",
+   "state": "TX",
+   "revenue": 600000,
+   "employees": 12,
+   "mfa": null,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-106",
+  "text": "Hi team,\n\nThey have about 8 employees. Mfa is on everywhere. They are based in Washington. Submission for Granite Software. Annual revenue is about 4.0mm. We do not currently back up servers. Requested coverage: 1.0 million.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Software",
+   "industry": "Technology",
+   "state": "WA",
+   "revenue": 4000000,
+   "employees": 8,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-107",
+  "text": "Hi team,\n\nSubmission for Granite Software. They have about 12 employees. History: no prior claims or incidents. We have multi-factor authentication enabled for all staff. Annual revenue is 2.0 million. Address: 410 Main St, Fresno, CA 78936. They have 3 locations. They are looking for a two million dollars limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Software",
+   "industry": "Technology",
+   "state": "CA",
+   "revenue": 2000000,
+   "employees": 12,
+   "mfa": true,
+   "edr": null,
+   "backups": null,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-108",
+  "text": "Hi team,\n\nHeadcount: 250 staff. History: no prior claims or incidents. Annual revenue is $9.0M. Submission for Pinecrest Dental Group. Requested coverage: about 2.0mm. We do not run edr. Founded in 1998, two offices. Address: 410 Main St, Albany, NY 73013. Mfa is enforced on all accounts. We have no offline backups.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Dental Group",
+   "industry": "Healthcare",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-109",
+  "text": "Hi team,\n\nAddress: 410 Main St, Austin, TX 73464. They are looking for a $5,000,000 limit. They have about 120 employees. Mfa is on everywhere. Submission for Granite Accounting. Revenue came in at 2.0 million last year. History: we had one incident in 2025. Founded in 1998, two offices. Backups are not tested. We do not run edr.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Accounting",
+   "industry": "Professional Services",
+   "state": "TX",
+   "revenue": 2000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-110",
+  "text": "Hi team,\n\nWe have no gaps in our mfa coverage. Submission for Granite Credit Union. Address: 410 Main St, Austin, TX 77426. Policy ref 44812, prior carrier expires in March. Backups are encrypted and verified weekly. A team of 250 people. Edr is not deployed. Revenue came in at about 32.0mm last year. Requested coverage: $5.0M.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Credit Union",
+   "industry": "Financial Services",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-111",
+  "text": "Hi team,\n\nThey have 3 locations. Submission for Prairie Software. Edr is not deployed. Mfa is enforced on all accounts. Revenue came in at $9,000,000 last year. History: no incidents in the past three years. A team of 8 people. They are looking for a 10.0 million limit. They are based in Ohio.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Software",
+   "industry": "Technology",
+   "state": "OH",
+   "revenue": 9000000,
+   "employees": 8,
+   "mfa": true,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-112",
+  "text": "Hi team,\n\nPolicy ref 44812, prior carrier expires in March. They are looking for a $10,000,000 limit. History: 2 incidents since 2023. They have about 60 employees. We have multi-factor authentication enabled for all staff. We keep tested backups offsite. Submission for Harbor Clinic. Revenue came in at two million dollars last year. We are evaluating edr vendors. They are based in Florida.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Clinic",
+   "industry": "Healthcare",
+   "state": "FL",
+   "revenue": 2000000,
+   "employees": 60,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-113",
+  "text": "Hi team,\n\nPolicy ref 44812, prior carrier expires in March. We do not currently back up servers. Submission for Falcon Manufacturing. A team of sixty people. Requested coverage: 5.0 million. Edr is not deployed. They are based in Washington. Revenue came in at 75.0 million last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Manufacturing",
+   "industry": "Manufacturing",
+   "state": "WA",
+   "revenue": 75000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-114",
+  "text": "Hi team,\n\nNo endpoint detection tooling yet. Requested coverage: about 5.0mm. History: no prior claims or incidents. They are based in Ohio. A team of 120 people. Founded in 1998, two offices. Revenue came in at $18.0M last year. Backups are not tested. Submission for Ironwood Credit Union.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Credit Union",
+   "industry": "Financial Services",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 120,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-115",
+  "text": "Hi team,\n\nAddress: 410 Main St, Dayton, OH 78015. They are looking for a $500,000 limit. Backups are encrypted and verified weekly. We run endpoint detection and response on all laptops. History: no incidents in the past three years. Revenue came in at four million dollars last year. They have about 25 employees. They have 3 locations. Submission for Granite Software.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Software",
+   "industry": "Technology",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 25,
+   "mfa": null,
+   "edr": true,
+   "backups": true,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-116",
+  "text": "Hi team,\n\nThey are based in Washington. History: 3 security incidents in the past 3 years. They have 3 locations. Mfa is planned for next quarter. Revenue came in at about 18.0mm last year. They are looking for a $500k limit. Submission for Northgate Dental Group. Headcount: 25 staff. Backups are encrypted and verified weekly. Edr is deployed on every endpoint.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Dental Group",
+   "industry": "Healthcare",
+   "state": "WA",
+   "revenue": 18000000,
+   "employees": 25,
+   "mfa": false,
+   "edr": true,
+   "backups": true,
+   "incidents": 3,
+   "limit": 500000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-117",
+  "text": "Hi team,\n\nThey are based in California. Annual revenue is $600k. We haven't rolled out multi-factor authentication. Policy ref 44812, prior carrier expires in March. We have no offline backups. Headcount: 25 staff. History: no prior claims or incidents. No endpoint detection tooling yet. Requested coverage: 1.0 million. Submission for Falcon Credit Union.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Credit Union",
+   "industry": "Financial Services",
+   "state": "CA",
+   "revenue": 600000,
+   "employees": 25,
+   "mfa": false,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-118",
+  "text": "Hi team,\n\nRevenue came in at about 32.0mm last year. They have about 60 employees. They have 3 locations. They are based in Texas. Submission for Harbor Credit Union. We have no offline backups. Requested coverage: about 5.0mm. History: 3 security incidents in the past 3 years.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Credit Union",
+   "industry": "Financial Services",
+   "state": "TX",
+   "revenue": 32000000,
+   "employees": 60,
+   "mfa": null,
+   "edr": null,
+   "backups": false,
+   "incidents": 3,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-119",
+  "text": "Hi team,\n\nEdr is not deployed. They are looking for a $500k limit. Submission for Falcon Clinic. Revenue came in at 18.0 million last year. Headcount: 12 staff. We keep tested backups offsite. History: no incidents in the past three years. Address: 410 Main St, Dayton, OH 76844. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Clinic",
+   "industry": "Healthcare",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 12,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-120",
+  "text": "Hi team,\n\nHistory: no incidents in the past three years. Submission for Ironwood Accounting. Requested coverage: $2.0M. They are based in New York. Revenue came in at two million dollars last year. A team of forty people. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Accounting",
+   "industry": "Professional Services",
+   "state": "NY",
+   "revenue": 2000000,
+   "employees": 40,
+   "mfa": null,
+   "edr": null,
+   "backups": null,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-121",
+  "text": "Hi team,\n\nThey are looking for a $500,000 limit. Backups are encrypted and verified weekly. We have multi-factor authentication enabled for all staff. History: 3 security incidents in the past 3 years. They are based in New York. Annual revenue is $600k. We are evaluating edr vendors. Headcount: 120 staff. Submission for Prairie Law Firm.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Law Firm",
+   "industry": "Professional Services",
+   "state": "NY",
+   "revenue": 600000,
+   "employees": 120,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 3,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-122",
+  "text": "Hi team,\n\nWe haven't rolled out multi-factor authentication. They are based in Florida. Annual revenue is $600,000. They have about 12 employees. Submission for Pinecrest Credit Union. Edr is deployed on every endpoint. History: no prior claims or incidents. They are looking for a $10,000,000 limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Credit Union",
+   "industry": "Financial Services",
+   "state": "FL",
+   "revenue": 600000,
+   "employees": 12,
+   "mfa": false,
+   "edr": true,
+   "backups": null,
+   "incidents": 0,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-123",
+  "text": "Hi team,\n\nEdr is not deployed. Revenue came in at $4,000,000 last year. We do not currently back up servers. We have multi-factor authentication enabled for all staff. Submission for Copperhead Manufacturing. They are based in Texas. Headcount: 60 staff. Requested coverage: one million dollars. Policy ref 44812, prior carrier expires in March.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Manufacturing",
+   "industry": "Manufacturing",
+   "state": "TX",
+   "revenue": 4000000,
+   "employees": 60,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-124",
+  "text": "Hi team,\n\nRevenue came in at 2.0 million last year. They are looking for a $500,000 limit. Submission for Beacon Retail. We have multi-factor authentication enabled for all staff. We keep tested backups offsite. History: no prior claims or incidents. Headcount: 120 staff. Address: 410 Main St, Dayton, OH 79043. Founded in 1998, two offices.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Retail",
+   "industry": "Retail",
+   "state": "OH",
+   "revenue": 2000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-125",
+  "text": "Hi team,\n\nHeadcount: 120 staff. Edr is deployed on every endpoint. They have 3 locations. Mfa is on everywhere. Submission for Summit Credit Union. They are based in Florida. Backups are encrypted and verified weekly. Revenue came in at 4.0 million last year. Requested coverage: $1,000,000.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Summit Credit Union",
+   "industry": "Financial Services",
+   "state": "FL",
+   "revenue": 4000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": true,
+   "backups": true,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "FAST_TRACK"
+ },
+ {
+  "id": "E-126",
+  "text": "Hi team,\n\nA team of forty people. They have 3 locations. Annual revenue is 18.0 million. They are looking for a two million dollars limit. Address: 410 Main St, Fresno, CA 76207. We keep tested backups offsite. No endpoint detection tooling yet. Submission for Keystone Logistics. We have multi-factor authentication enabled for all staff. History: a single phishing incident last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Keystone Logistics",
+   "industry": "Transportation",
+   "state": "CA",
+   "revenue": 18000000,
+   "employees": 40,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-127",
+  "text": "Hi team,\n\nThey have about 8 employees. They have 3 locations. They are based in Ohio. Edr is not deployed. Annual revenue is $4.0M. They are looking for a 5.0 million limit. We keep tested backups offsite. Submission for Harbor Law Firm. History: we had one incident in 2025.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Law Firm",
+   "industry": "Professional Services",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 8,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-128",
+  "text": "Hi team,\n\nRequested coverage: $2.0M. They are based in Washington. Mfa is not in place. Revenue came in at $2,000,000 last year. Headcount: 8 staff. Submission for Prairie Clinic. History: one ransomware incident in 2024. We run endpoint detection and response on all laptops. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Clinic",
+   "industry": "Healthcare",
+   "state": "WA",
+   "revenue": 2000000,
+   "employees": 8,
+   "mfa": false,
+   "edr": true,
+   "backups": null,
+   "incidents": 1,
+   "limit": 2000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-129",
+  "text": "Hi team,\n\nBackups are not tested. Revenue came in at $9.0M last year. They are looking for a $5,000,000 limit. They are based in Florida. History: no incidents in the past three years. They have about 8 employees. Founded in 1998, two offices. Submission for Cedar Ridge Accounting. We are evaluating edr vendors.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Accounting",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 9000000,
+   "employees": 8,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-130",
+  "text": "Hi team,\n\nThey are based in Texas. Submission for Prairie Logistics. We do not currently back up servers. We haven't rolled out multi-factor authentication. Headcount: 40 staff. We are evaluating edr vendors. Policy ref 44812, prior carrier expires in March. They are looking for a $10.0M limit. History: a single phishing incident last year. Revenue came in at $600k last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Prairie Logistics",
+   "industry": "Transportation",
+   "state": "TX",
+   "revenue": 600000,
+   "employees": 40,
+   "mfa": false,
+   "edr": false,
+   "backups": false,
+   "incidents": 1,
+   "limit": 10000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-131",
+  "text": "Hi team,\n\nSubmission for Atlas Dental Group. Policy ref 44812, prior carrier expires in March. Annual revenue is $600,000. They are looking for a 1.0 million limit. History: no incidents in the past three years. We are evaluating edr vendors. Address: 410 Main St, Tampa, FL 72765. They have about 8 employees. Backups are encrypted and verified weekly.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Atlas Dental Group",
+   "industry": "Healthcare",
+   "state": "FL",
+   "revenue": 600000,
+   "employees": 8,
+   "mfa": null,
+   "edr": false,
+   "backups": true,
+   "incidents": 0,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-132",
+  "text": "Hi team,\n\nAnnual revenue is nine million dollars. Address: 410 Main St, Austin, TX 79162. Submission for Keystone Clinic. Requested coverage: $500k. They have 3 locations. A team of 120 people. We have no gaps in our mfa coverage. History: no prior claims or incidents. No endpoint detection tooling yet. We do not currently back up servers.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Keystone Clinic",
+   "industry": "Healthcare",
+   "state": "TX",
+   "revenue": 9000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-133",
+  "text": "Hi team,\n\nNightly offline backups are tested monthly. Address: 410 Main St, Dayton, OH 79837. No endpoint detection tooling yet. We have multi-factor authentication enabled for all staff. Requested coverage: $500k. Revenue came in at $600k last year. History: we had one incident in 2025. They have 3 locations. Submission for Falcon Clinic. Headcount: 8 staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Falcon Clinic",
+   "industry": "Healthcare",
+   "state": "OH",
+   "revenue": 600000,
+   "employees": 8,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 1,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-134",
+  "text": "Hi team,\n\nSubmission for Northgate Credit Union. Mfa is enforced on all accounts. They have about 25 employees. History: no prior claims or incidents. Backups are encrypted and verified weekly. Annual revenue is $75.0M. Address: 410 Main St, Albany, NY 74549. Requested coverage: $500k.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Credit Union",
+   "industry": "Financial Services",
+   "state": "NY",
+   "revenue": 75000000,
+   "employees": 25,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-135",
+  "text": "Hi team,\n\nSubmission for Pinecrest Software. Address: 410 Main St, Dayton, OH 76139. They have about 120 employees. History: no incidents in the past three years. No mfa at this time. Requested coverage: $500k. Edr is deployed on every endpoint. Founded in 1998, two offices. Annual revenue is about 2.0mm.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Software",
+   "industry": "Technology",
+   "state": "OH",
+   "revenue": 2000000,
+   "employees": 120,
+   "mfa": false,
+   "edr": true,
+   "backups": null,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-136",
+  "text": "Hi team,\n\nSubmission for Cedar Ridge Dental Group. Policy ref 44812, prior carrier expires in March. We have no offline backups. History: 3 security incidents in the past 3 years. Annual revenue is 18.0 million. Mfa is on everywhere. They are looking for a about 2.0mm limit. They are based in Ohio. Headcount: 25 staff. No endpoint detection tooling yet.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Dental Group",
+   "industry": "Healthcare",
+   "state": "OH",
+   "revenue": 18000000,
+   "employees": 25,
+   "mfa": true,
+   "edr": false,
+   "backups": false,
+   "incidents": 3,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-137",
+  "text": "Hi team,\n\nSubmission for Ironwood Software. Address: 410 Main St, Dayton, OH 74670. We keep tested backups offsite. Requested coverage: five million dollars. We have multi-factor authentication enabled for all staff. We run endpoint detection and response on all laptops. Annual revenue is $600k. They have 3 locations. Headcount: 60 staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Software",
+   "industry": "Technology",
+   "state": "OH",
+   "revenue": 600000,
+   "employees": 60,
+   "mfa": true,
+   "edr": true,
+   "backups": true,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "FAST_TRACK"
+ },
+ {
+  "id": "E-138",
+  "text": "Hi team,\n\nWe have no offline backups. Submission for Ironwood Dental Group. They are based in New York. Edr is not deployed. History: 3 security incidents in the past 3 years. They have about 35 employees. Policy ref 44812, prior carrier expires in March. Annual revenue is $2.0M. They are looking for a 1.0 million limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Ironwood Dental Group",
+   "industry": "Healthcare",
+   "state": "NY",
+   "revenue": 2000000,
+   "employees": 35,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": 3,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-139",
+  "text": "Hi team,\n\nThey are looking for a $5,000,000 limit. We do not run edr. A team of 250 people. We keep tested backups offsite. They are based in Florida. Annual revenue is $2.0M. Submission for Copperhead Accounting. We have no gaps in our mfa coverage. History: 2 incidents since 2023.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Copperhead Accounting",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 2000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": false,
+   "backups": true,
+   "incidents": 2,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-140",
+  "text": "Hi team,\n\nMfa is on everywhere. Founded in 1998, two offices. Submission for Beacon Retail. Revenue came in at $4,000,000 last year. History: no prior claims or incidents. A team of 250 people. They are looking for a $500k limit. They are based in Ohio. We do not run edr.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Retail",
+   "industry": "Retail",
+   "state": "OH",
+   "revenue": 4000000,
+   "employees": 250,
+   "mfa": true,
+   "edr": false,
+   "backups": null,
+   "incidents": 0,
+   "limit": 500000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-141",
+  "text": "Hi team,\n\nThey are looking for a 2.0 million limit. We run endpoint detection and response on all laptops. Submission for Lone Star Construction. We have multi-factor authentication enabled for all staff. Annual revenue is 18.0 million. History: 2 incidents since 2023. Nightly offline backups are tested monthly. Founded in 1998, two offices. Address: 410 Main St, Tacoma, WA 79956. They have about 120 employees.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Lone Star Construction",
+   "industry": "Construction",
+   "state": "WA",
+   "revenue": 18000000,
+   "employees": 120,
+   "mfa": true,
+   "edr": true,
+   "backups": true,
+   "incidents": 2,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-142",
+  "text": "Hi team,\n\nWe keep tested backups offsite. Submission for Evergreen Dental Group. They have about 60 employees. Address: 410 Main St, Fresno, CA 77020. They are looking for a five million dollars limit. Policy ref 44812, prior carrier expires in March. History: no incidents in the past three years. Annual revenue is $600k.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Evergreen Dental Group",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 600000,
+   "employees": 60,
+   "mfa": null,
+   "edr": null,
+   "backups": true,
+   "incidents": 0,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-143",
+  "text": "Hi team,\n\nEdr is deployed on every endpoint. Headcount: 25 staff. Mfa is not in place. Backups are not tested. Annual revenue is about 4.0mm. They are based in California. History: one ransomware incident in 2024. Submission for Beacon Clinic. They are looking for a 5.0 million limit.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Clinic",
+   "industry": "Healthcare",
+   "state": "CA",
+   "revenue": 4000000,
+   "employees": 25,
+   "mfa": false,
+   "edr": true,
+   "backups": false,
+   "incidents": 1,
+   "limit": 5000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-144",
+  "text": "Hi team,\n\nSubmission for Bluebonnet Retail. We have no gaps in our mfa coverage. A team of 12 people. Founded in 1998, two offices. Backups are not tested. History: no prior claims or incidents. Revenue came in at $600,000 last year. They are looking for a $2,000,000 limit. Address: 410 Main St, Tampa, FL 71388.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Bluebonnet Retail",
+   "industry": "Retail",
+   "state": "FL",
+   "revenue": 600000,
+   "employees": 12,
+   "mfa": true,
+   "edr": null,
+   "backups": false,
+   "incidents": 0,
+   "limit": 2000000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ },
+ {
+  "id": "E-145",
+  "text": "Hi team,\n\nBackups are encrypted and verified weekly. Annual revenue is about 75.0mm. They are looking for a 5.0 million limit. A team of forty people. They are based in Ohio. Submission for Harbor Construction. Mfa is on everywhere. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Harbor Construction",
+   "industry": "Construction",
+   "state": "OH",
+   "revenue": 75000000,
+   "employees": 40,
+   "mfa": true,
+   "edr": null,
+   "backups": true,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "REFER_UNDERWRITER"
+ },
+ {
+  "id": "E-146",
+  "text": "Hi team,\n\nWe are evaluating edr vendors. We do not have mfa yet. Submission for Northgate Law Firm. Address: 410 Main St, Tampa, FL 75576. Requested coverage: $500,000. Headcount: 12 staff. History: 2 incidents since 2023. Revenue came in at $4.0M last year.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Northgate Law Firm",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 4000000,
+   "employees": 12,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": 2,
+   "limit": 500000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-147",
+  "text": "Hi team,\n\nHistory: 2 incidents since 2023. We do not currently back up servers. They are looking for a $1.0M limit. Headcount: 35 staff. We do not have mfa yet. Address: 410 Main St, Tampa, FL 74584. Edr is deployed on every endpoint. Revenue came in at $600,000 last year. Submission for Granite Accounting. They have 3 locations.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Granite Accounting",
+   "industry": "Professional Services",
+   "state": "FL",
+   "revenue": 600000,
+   "employees": 35,
+   "mfa": false,
+   "edr": true,
+   "backups": false,
+   "incidents": 2,
+   "limit": 1000000
+  },
+  "truth_route": "DECLINE"
+ },
+ {
+  "id": "E-148",
+  "text": "Hi team,\n\nThey have about 60 employees. Policy ref 44812, prior carrier expires in March. Annual revenue is about 9.0mm. Requested coverage: about 1.0mm. Address: 410 Main St, Tampa, FL 73665. Submission for Beacon Construction. We do not run edr. We do not have mfa yet.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Beacon Construction",
+   "industry": "Construction",
+   "state": "FL",
+   "revenue": 9000000,
+   "employees": 60,
+   "mfa": false,
+   "edr": false,
+   "backups": null,
+   "incidents": null,
+   "limit": 1000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-149",
+  "text": "Hi team,\n\nRequested coverage: about 5.0mm. We do not currently back up servers. Revenue came in at $9,000,000 last year. They have about 120 employees. Founded in 1998, two offices. Submission for Pinecrest Logistics. We do not run edr. They are based in New York.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Pinecrest Logistics",
+   "industry": "Transportation",
+   "state": "NY",
+   "revenue": 9000000,
+   "employees": 120,
+   "mfa": null,
+   "edr": false,
+   "backups": false,
+   "incidents": null,
+   "limit": 5000000
+  },
+  "truth_route": "NEEDS_INFO"
+ },
+ {
+  "id": "E-150",
+  "text": "Hi team,\n\nRequested coverage: $500k. Annual revenue is $600k. Submission for Cedar Ridge Credit Union. History: two incidents in the last three years. They have about 12 employees. We have no offline backups. All devices have edr installed. Address: 410 Main St, Fresno, CA 78730. They have 3 locations. We have multi-factor authentication enabled for all staff.\n\nThanks,\nA. Broker",
+  "truth": {
+   "insured": "Cedar Ridge Credit Union",
+   "industry": "Financial Services",
+   "state": "CA",
+   "revenue": 600000,
+   "employees": 12,
+   "mfa": true,
+   "edr": true,
+   "backups": false,
+   "incidents": 2,
+   "limit": 500000
+  },
+  "truth_route": "STANDARD_REVIEW"
+ }
+]
